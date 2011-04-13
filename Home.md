@@ -7,19 +7,19 @@ The design of our open-source software is based on the observation of translator
 Features
 --------
 
-[[texts.png|frame|width=200px]]
+[[texts.png|frame|width=640px]]
 A "texts-base" rather than a "data-base".
 
-[[translations.png|frame|width=200px]][[translations_gr.png|frame|width=200px]]
+[[translations.png|frame|width=640px]][[translations_gr.png|frame|width=640px]]
 Translate parts of an original text with your team (or on your own).
 
-[[concordance.png|frame|width=200px]][[concordance_gr.png|frame|width=200px]]
+[[concordance.png|frame|width=640px]][[concordance_gr.png|frame|width=640px]]
 Check the on-site concordance for context-dependent phrases.
 
-[[translations_gr2.png|frame|width=200px]]
+[[translations_gr2.png|frame|width=640px]]
 Compare different translations of the same text.
 
-Note: Those figures are design mockups. Core features are already implemented. Check the [roadmap](issues) for more details of what is to be done.
+Note: Those figures are design mockups. Core features are already [in production](http://traduxio.hypertopic.org/). Check the [roadmap](issues) for more details of what is to be done.
 
 Freedom
 -------
