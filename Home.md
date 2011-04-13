@@ -19,6 +19,9 @@ Check the on-site concordance for context-dependent phrases.
 [[translations_gr2.png|frame|width=640px]]
 Compare different translations of the same text.
 
+[[copyrights.png|frame|width=640px]]
+Protect copyrights.
+
 Note: Those figures are design mockups. Core features are already [in production](http://traduxio.hypertopic.org/). Check the [roadmap](issues) for more details of what is to be done.
 
 Freedom
