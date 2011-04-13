@@ -37,15 +37,15 @@ By design, our database does not contain a translation memory but [[texts stored
 Credits
 -------
 
-*Project lead*: Philippe Lacour.
+**Project lead**: Philippe Lacour.
 
-*Design*: Aurélien Bénel, Diana Zambon.
+**Design**: Aurélien Bénel, Diana Zambon.
 
-*Development*: Diana Zambon, Franck Eyraud.
+**Development**: Diana Zambon, Franck Eyraud.
 
-*Fund raising & community building*: Any Freitas.
+**Fund raising & community building**: Any Freitas.
 
-*Localization*: Юлия Гончарова, Diana Zambon.
+**Localization**: Юлия Гончарова, Diana Zambon.
 
 
 References
