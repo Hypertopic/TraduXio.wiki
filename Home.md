@@ -1,6 +1,6 @@
 TraduXio – A participative platform for cultural texts translators
 
-Although [machine translation](machine_translation.jpg) and [translation memories](http://www.fti.uab.es/tradumatica/revista/num0/articles/khfreigang/dejavu.gif) are frequently used in business, they are inadequate to translate a text from a culture to another one. When faced with philosophy, literature or ancient texts, professional translators have to cope with the fact that the most important things to "translate" are often in the style, in details, or even unwritten.
+Although [[machine translation|machine_translation.jpg]] and [translation memories](http://www.fti.uab.es/tradumatica/revista/num0/articles/khfreigang/dejavu.gif) are frequently used in business, they are inadequate to translate a text from a culture to another one. When faced with philosophy, literature or ancient texts, professional translators have to cope with the fact that the most important things to "translate" are often in the style, in details, or even unwritten.
 
 The design of our open-source software is based on the observation of translators' working sessions. The resulting human interface allows to confront different points of view on the same opus (several translators in several languages) and to foster intertextuality between opuses from the same time or genre.
 
@@ -32,20 +32,20 @@ Besides, the service we shall host will let you free:
 - to choose a [free license](http://creativecommons.org/choose/) to publish your work with,
 - or to quit and take your texts with you.
 
-By design, our database does not contain a translation memory but [texts stored so that concordances can be made](db_schema.svg). We do not have small reusable phrases but long singular sentences in context. There are no derivative data we would steal from your work. Sentences are yours and will remain yours.
+By design, our database does not contain a translation memory but [[texts stored so that concordances can be made|db_schema.svg]]. We do not have small reusable phrases but long singular sentences in context. There are no derivative data we would steal from your work. Sentences are yours and will remain yours.
 
 Credits
 -------
 
-Project lead: Philippe Lacour.
+*Project lead*: Philippe Lacour.
 
-Design: Aurélien Bénel, Diana Zambon.
+*Design*: Aurélien Bénel, Diana Zambon.
 
-Development: Diana Zambon, Franck Eyraud.
+*Development*: Diana Zambon, Franck Eyraud.
 
-Fund raising & community building: Any Freitas.
+*Fund raising & community building*: Any Freitas.
 
-Localization: Юлия Гончарова, Diana Zambon.
+*Localization*: Юлия Гончарова, Diana Zambon.
 
 
 References
