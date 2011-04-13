@@ -47,6 +47,7 @@ Credits
 
 **Localization**: Юлия Гончарова, Diana Zambon.
 
+**Partners**: [Unesco](http://portal.unesco.org/), [World association of young scientists](http://ways.org/), [Union latina] (http://www.unilat.org/), [Délégation générale à la langue française et aux langues de France](http://www.dglf.culture.gouv.fr/), [Organisation internationale de la francophonie](http://www.francophonie.org/), [Centre Marc Bloch](http://www.cmb.hu-berlin.de/cmb/).
 
 References
 ----------
