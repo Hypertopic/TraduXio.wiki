@@ -1,6 +1,9 @@
 Design 0
 [[design-0.png]]
 
+Design 0 with open menu
+[[design-0-openmenu.png]]
+
 Design 1
 [[design-1.png]]
 
