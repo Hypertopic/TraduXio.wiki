@@ -13,4 +13,15 @@ Design 2 with visible tags
 Design 2 with hidden tags
 [[design-2(tag-closed).png]]
 
-The tags are always hideable, even in the designs 0 and 1,
+The tags are always hideable, in every design.
+
+Design 3
+The default page (just after loading).i
+[[design3-base.png]]
+
+After clicking on a wheel (the original text's or the translation's one), the corresponding menu icons will appear. Clicking again on the wheel will hide them.
+Two types of the descriptions are provided: with only the element's title, appearing "when the mouse is over, or a permanent label for each icon.
+[[design3-descriptions.png]]
+
+The tags can independently be hidden/shown, but  an alternative is to make them depend from the same wheel instead of the arrow.
+[[design3-descriptions-notag.png]]
