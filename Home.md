@@ -55,9 +55,5 @@ Credits
 References
 ----------
 
-Philippe Lacour, Aurélien Bénel, Franck Eyraud, Any Freitas, Diana Zambon.
-TIC, collaboration et traduction : Vers de nouveaux laboratoires numériques de translocalisation culturelle
-[Meta: Translators’ journal. vol. 55 no. 4](http://www.erudit.org/revue/meta/2010/v55/n4/). Presses universitaires de Montréal. 2010
-
-Aurélien Bénel, Philippe Lacour. Towards a participative platform for cultural texts translators. El Morr, Christo; Maret, Pierre (Eds.). [Virtual Community Building and the Information Society: Current and Future Directions](http://www.igi-global.com/bookstore/titledetails.aspx?titleid=50526). IGI Global, to be published.
-
+* [for computer scientists](http://publications.icd.utt.fr/316a93a7d5280e99f1c696309a00bf49),
+* [for translators](http://publications.icd.utt.fr/71376a63935238483d1e86d5690005fd).
