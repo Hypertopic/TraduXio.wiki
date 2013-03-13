@@ -56,4 +56,4 @@ References
 ----------
 
 * [about the software](http://publications.icd.utt.fr/316a93a7d5280e99f1c696309a00bf49),
-* [about challenges of the project](http://publications.icd.utt.fr/71376a63935238483d1e86d5690005fd).
+* [about the challenges of the project](http://publications.icd.utt.fr/71376a63935238483d1e86d5690005fd).
