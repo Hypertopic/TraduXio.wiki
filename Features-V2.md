@@ -6,6 +6,7 @@ Dans l'objectif de la v2, nous avons listé les fonctionnalités indispensables.
 * Chercher une expression dans une concordance dans le respect du droit de citation ([Ticket](https://github.com/benel/TraduXio/issues/27))
 * Ne garder dans la concordance que les extraits d’un auteur, d’une époque, d’une œuvre… ([Ticket](https://github.com/benel/TraduXio/issues/28))
 * Comparer des traductions d’une œuvre originale ([Ticket](https://github.com/benel/TraduXio/issues/32))
+* Commenter une partie d'une œuvre originale ([Ticket](https://github.com/benel/TraduXio/issues/30))
 * Imprimer un texte traduit ([Ticket](https://github.com/benel/TraduXio/issues/34))
 * Signaler un non-respect du droit d’auteur ([Ticket](https://github.com/benel/TraduXio/issues/31))
 
