@@ -1,4 +1,4 @@
-Dans l'objectif de la v2, nous avons listé les fonctionnalités indispensables. Pour chacune d'entre elles, voici l'état actuel, ainsi que les pistes pour les améliorer :
+Dans l'objectif de la version 2 du site, nous avons listé les fonctionnalités indispensables. Pour chacune d'entre elles, voici l'état actuel, ainsi que les pistes pour les améliorer :
 
 # Lecture
 
