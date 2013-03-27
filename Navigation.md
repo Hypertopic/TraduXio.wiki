@@ -1,8 +1,8 @@
 Lors de la navigation au sein des œuvres et des traductions, différents cas peuvent apparaître. Les œuvres affichées dépende de plusieurs critères :
 
-- 1 - Licence de l’œuvre originale.
-- 2 - Licence de la traduction.
-- 3 - L’œuvre possède-t-elle une traduction ou non ? (et l'utilisateur est-il authentifié?).
+- Cas 1 - Licence de l’œuvre originale.
+- Cas 2 - Licence de la traduction.
+- Cas 3 - L’œuvre possède-t-elle une traduction ou non ? (et l'utilisateur est-il authentifié?).
 
 Cas 3 :
 - Si l'utilisateur est authentifié, afficher toutes les œuvres, y compris celle n'ayant pas traduction.
@@ -10,14 +10,14 @@ Cas 3 :
 
 **Exemple de scénario d'utilisation :**
 
-Ajout d'une oeuvre :
-- 1 L'utilisateur enregistré ajoute une oeuvre (texte, auteur, titre...).
+Ajout d'une œuvre :
+- 1 L'utilisateur enregistré ajoute une œuvre (texte, auteur, titre...).
 - 2 Il précise alors la licence
 - 3 Si la licence est publique et que l'utilisateur enregistré a commencé la traduction, alors l'oeuvre apparait dans la navigation.
 
 Cas alternatif au #3 : 
-- Si la licence est privé, alors l'oeuvre n'est visible que pour l'utilisateur enregistré.
-- Si l'utilisateur enregistré n'a pas commencé la traduction, l'oeuvre n'apparait pas dans la navigation.
+- Si la licence est privé, alors l’œuvre n'est visible que pour l'utilisateur enregistré.
+- Si l'utilisateur enregistré n'a pas commencé la traduction, l’œuvre n'apparait pas dans la navigation.
 
 
 
