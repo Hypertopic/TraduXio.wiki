@@ -11,9 +11,9 @@ Cas 3 :
 Exemple de scénario d'utilisation :
 
 Ajout d'une oeuvre :
-#1 L'utilisateur enregistré ajoute une oeuvre (texte, auteur, titre...).
-#2 Il précise alors la license
-#3 Si la licence est publique et que l'utilisateur enregistré a commencé la traduction, alors l'oeuvre apparait dans la navigation.
+1 L'utilisateur enregistré ajoute une oeuvre (texte, auteur, titre...).
+2 Il précise alors la license
+3 Si la licence est publique et que l'utilisateur enregistré a commencé la traduction, alors l'oeuvre apparait dans la navigation.
 
 Cas alternatif au #3 : 
 - Si la licence est privé, alors l'oeuvre n'est visible que pour l'utilisateur enregistré.
