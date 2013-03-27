@@ -4,7 +4,7 @@ Lors de la navigation au sein des œuvres et des traductions, différents cas pe
 - Cas 2 - Licence de la traduction.
 - Cas 3 - L’œuvre possède-t-elle une traduction ou non ? (et l'utilisateur est-il authentifié?).
 
-Cas 3 :
+_**Cas 3 :**_
 - Si l'utilisateur est authentifié, afficher toutes les œuvres, y compris celle n'ayant pas traduction.
 - Si l'utilisateur n'est pas authentifié, afficher uniquement les œuvres ayant déjà une traduction en cours.
 
