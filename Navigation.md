@@ -8,7 +8,7 @@ Cas 3 :
 - Si l'utilisateur est authentifié, afficher toutes les œuvres, y compris celle n'ayant pas traduction.
 - Si l'utilisateur n'est pas authentifié, afficher uniquement les œuvres ayant déjà une traduction en cours.
 
-Exemple de scénario d'utilisation :
+**Exemple de scénario d'utilisation :**
 
 Ajout d'une oeuvre :
 - 1 L'utilisateur enregistré ajoute une oeuvre (texte, auteur, titre...).
