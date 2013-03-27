@@ -8,4 +8,16 @@ Cas 3 :
 - Si l'utilisateur est authentifié, afficher toutes les œuvres, y compris celle n'ayant pas traduction.
 - Si l'utilisateur n'est pas authentifié, afficher uniquement les œuvres ayant déjà une traduction en cours.
 
+Exemple de scénario d'utilisation :
+
+Ajout d'une oeuvre :
+#1 L'utilisateur enregistré ajoute une oeuvre (texte, auteur, titre...).
+#2 Il précise alors la license
+#3 Si la licence est publique et que l'utilisateur enregistré a commencé la traduction, alors l'oeuvre apparait dans la navigation.
+
+Cas alternatif au #3 : 
+- Si la licence est privé, alors l'oeuvre n'est visible que pour l'utilisateur enregistré.
+- Si l'utilisateur enregistré n'a pas commencé la traduction, l'oeuvre n'apparait pas dans la navigation.
+
+
 
