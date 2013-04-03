@@ -11,3 +11,4 @@ On souhaite que le système recherche le mot exacte ou les déclinaisons de ce m
 
 Par exemple pour le mot "organisation", le système recherche aussi le mot "organisations"
 Pour "organis" le système recherche toutes les déclinaisons, comme "organiser", "organisation", "organisant"...
+![organis_2](http://i.imgur.com/NcS3sN4.png)
