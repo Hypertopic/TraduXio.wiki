@@ -9,7 +9,7 @@ Si la licence est public, afficher l'oeuvre (ou la traduction) lors de la naviga
 Sinon non.
 
 _**Cas 3 :**_
-- Si l'utilisateur est authentifié, afficher toutes les œuvres, y compris celle n'ayant pas traduction.
+- Si l'utilisateur est authentifié, afficher toutes les œuvres, y compris celle n'ayant pas encore de traduction.
 - Si l'utilisateur n'est pas authentifié, afficher uniquement les œuvres ayant déjà une traduction en cours.
 
 **Exemple de scénario d'utilisation :**
