@@ -7,4 +7,7 @@ Pour certaines langues, le système recherche tous les mots ayant la même racin
 ![organisation](http://i.imgur.com/DRuXL1u.png)
 
 	**Etat souhaité : **
-On souhaite que le système recherche le mot exacte ou les déclinaisons de ce mot. par exemple pour le mot "organisation", le système recherche aussi le mot "organisations", pour "organis" le système recherche toutes les déclinaisons, comme "organiser", "organisation", "organisant"...
+On souhaite que le système recherche le mot exacte ou les déclinaisons de ce mot. 
+
+Par exemple pour le mot "organisation", le système recherche aussi le mot "organisations"
+Pour "organis" le système recherche toutes les déclinaisons, comme "organiser", "organisation", "organisant"...
