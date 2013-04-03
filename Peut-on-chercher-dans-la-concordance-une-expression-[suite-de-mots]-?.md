@@ -1,5 +1,3 @@
-**Peut-on chercher dans la concordance une expression (suite de mots) ?**
-
 * Dans l’état actuel (version 1) ce n’est pas possible.
 ![http://i.imgur.com/5I9y58o.png](http://i.imgur.com/5I9y58o.png)
 On voit dans l'exemple précédent que la recherche de l'expression "petite maison blanche" renvoie également des textes contenants les mots "petite", "maison", ou "blanche" séparément. Ce n'est pas le fonctionnement souhaité.
