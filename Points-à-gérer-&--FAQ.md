@@ -9,4 +9,4 @@ Il nous a paru pertinent de discuter des points suivants :
 
 _**Foire aux questions**_ 
 
-- [Peut on chercher dans la concordance une expression (suite de mots) ?](https://github.com/benel/TraduXio/wiki/Peut-on-chercher-dans-la-concordance-une-expression-(suite-de-mots)) ?
+- [Lalala](https://github.com/benel/TraduXio/wiki/Peut-on-chercher-dans-la-concordance-une-expression-(suite-de-mots)) ?
