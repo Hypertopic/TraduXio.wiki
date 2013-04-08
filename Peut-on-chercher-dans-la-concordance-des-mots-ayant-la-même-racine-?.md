@@ -1,5 +1,3 @@
-Peut-on chercher dans la concordance des mots ayant la même racine ? 
-
 ## Etat actuel 
 
 Pour certaines langues, le système recherche tous les mots ayant la même racine que la recherche. 
