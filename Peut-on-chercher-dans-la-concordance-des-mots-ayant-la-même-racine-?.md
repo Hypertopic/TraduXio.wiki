@@ -5,7 +5,9 @@ Cela n'est pas forcément l'effet souhaité, de plus la recherche est fortement 
 
 _Exemple en français :_
 ![organis](http://i.imgur.com/sn8yGer.png)
+
 Dans ce premier exemple, le mot recherché ("organis") n'existe pas mais possède une racine. La recherche devrait donc renvoyé tous contenant "organis".
+
 ![organisation](http://i.imgur.com/DRuXL1u.png)
 Dans ce second exemple, la concordance des mots ayant la même racine fonctionne lorsque le mot est complet.
 
