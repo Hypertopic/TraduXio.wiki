@@ -1,12 +1,8 @@
 La recherche de concordance doit pouvoir permettre d'effectuer des recherches sur une expression entière (suite de mots) ou alors pour chaque mot séparément.
 
-## Etat actuel
-
-Dans l’état actuel (version 1) ce n’est pas possible.
+Dans l’état actuel, la recherche d'expression ne fonctionne pas. En effet, la recherche s'effectue mot à mot alors qu'elle devrait prendre en compte tous les mots.
 
 ![http://i.imgur.com/5I9y58o.png](http://i.imgur.com/5I9y58o.png)
-On voit dans l'exemple précédent que la recherche de l'expression "petite maison blanche" renvoie également des textes contenants les mots "petite", "maison", ou "blanche" séparément. Ce n'est pas le fonctionnement souhaité.
+L'exemple précédent montre que la recherche de l'expression "petite maison blanche" renvoie les textes contenants tous les mots "petite", "maison", ou "blanche".
 
-## Etat souhaité
-
-La version 2 offrira cette possibilité. Ce sera le fonctionnement de base de la recherche de concordance. La recherche de différents mots non consécutifs sera à préciser à l’aide d’une option sur la page de recherche.
+C'est pourquoi une nouvelle version est nécessaire. Cette fonctionnalité devrait renvoyer uniquement le premier texte qui contient l'expression entière à savoir "petite maison blanche". Cette recherche d'expression s'activera à l’aide d’une option sur le formulaire de recherche.
