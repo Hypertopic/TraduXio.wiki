@@ -1,6 +1,6 @@
 Peut-on chercher dans la concordance des mots ayant la même racine ? 
 
-	# **État actuel :** 
+# Etat actuel 
 Pour certaines langues, le système recherche tous les mots ayant la même racine que la recherche. 
 Cela n'est pas forcément l'effet souhaité et ralentit fortement la recherche.
 
@@ -14,7 +14,7 @@ _Exemple en grec ancien :_
 
 ![ca2](http://i.imgur.com/gRqqtTV.png)
 
-	# **État souhaité : **
+# État souhaité
 On souhaite que le système recherche le mot exact et/ou les déclinaisons de ce mot. 
 
 Par exemple pour le mot "organisation" : 
