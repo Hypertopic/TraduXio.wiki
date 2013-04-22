@@ -30,8 +30,6 @@ Fier de son travail, Jean M. décide de rendre sa traduction visible à tous les
 
 Sources :
 
-http://www.doppeltext.com/de/zweisprachige-buecher/s28/zola-germinal/franz%C3%B6sisch-deutsch#toc
-
-http://beq.ebooksgratuits.com/vents/zola-13.pdf
-
-http://www.jlroberson.org/public_domain/Germinal_Zola.pdf
+* [Germinal (Emile Zola) - Oeuvre originale, 1885](http://beq.ebooksgratuits.com/vents/zola-13.pdf)
+* [Germinal (Emile Zola) - Traduit en anglais par Havelock Ellis, 1894](http://www.jlroberson.org/public_domain/Germinal_Zola.pdf)
+* [Germinal (Emile Zola) - Traduit en allemand par Armin Schwarz, 2012](http://www.doppeltext.com/de/zweisprachige-buecher/s28/zola-germinal/)
