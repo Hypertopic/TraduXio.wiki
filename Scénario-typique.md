@@ -8,7 +8,7 @@ Malheureusement, il est désappointé de voir que la seule traduction proposée 
 
 Jean M. a du mal à traduire l'expression *l'embrun aveuglant des ténèbres*, utilisée par Zola dans le texte. Il lance alors une recherche de concordance avec cette expression, mais ne trouve aucun résultat. Il relance une recherche en simplifiant l'expression et en indiquant simplement *l'embrun aveuglant*. Cette fois-ci, un résultat apparaît ; il s'agit d'une traduction d'un autre texte en allemand, une langue qu'il connaît bien et dont les racines se rapprochent de la langue anglaise. Il a donc réussi à traduire le sens de l'expression *l'embrun aveuglant des ténèbres*.
 
-Fier de son travail, Jean M. décide de rendre sa traduction visible à tous les utilisateurs, en cochant la licence *Attribution - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions 3.0 France*. Ainsi, si un autre utilisateur se retrouvait dans la même situation que lui, il pourrait directement avoir accès à la traduction en anglais de Germinal.
+Fier de son travail, Jean M. décide de rendre sa traduction visible à tous les utilisateurs, en cochant la licence *Attribution - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions 3.0 France*. Ainsi, si un autre utilisateur se retrouvait dans la même situation que lui, il pourrait directement avoir accès à la traduction en anglais de Germinal, et l'utiliser dans un cadre non commercial.
 
 ***
 
