@@ -1,3 +1,4 @@
+## Version 1
 
 Traduxio est un outil de traduction collaboratif où les utilisateurs peuvent consulter et proposer des traductions sur des œuvres originales.
 
@@ -12,3 +13,5 @@ BLT a du mal à saisir le sens du mot « embrun » utilisé par Zola dans le tex
 Une nouvelle fenêtre apparait avec le résultat de la recherche. Malheureusement aucun résultat n’est disponible en anglais, mais il est étonné de retrouver un résultat d’un utilisateur en Italie où il a vécu toute sa jeunesse. Il a donc réussi à comprendre le sens du mot « embrun » et à le traduire.
 
 Fier de son travail il décide de rendre sa traduction visible à tous les utilisateurs en cochant la licence ‘Attribution - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions 3.0 France’. Ainsi si un autre utilisateur se retrouvait dans la même situation que BLT, il pourrait directement avoir accès à la traduction en anglais de Germinal.
+
+## Version 2
