@@ -31,3 +31,7 @@ Fier de son travail, Jean M. décide de rendre sa traduction visible à tous les
 Sources :
 
 http://www.doppeltext.com/de/zweisprachige-buecher/s28/zola-germinal/franz%C3%B6sisch-deutsch#toc
+
+http://beq.ebooksgratuits.com/vents/zola-13.pdf
+
+http://www.jlroberson.org/public_domain/Germinal_Zola.pdf
