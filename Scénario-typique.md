@@ -4,7 +4,7 @@ Traduxio est un outil de traduction collaboratif où les utilisateurs peuvent co
 
 "Bob Le Traducteur" un professeur de langue française arrive sur le site de Traduxio pour rechercher une traduction anglaise de Germinal d’Emile Zola pour son atelier de lecture du samedi soir. Pour ce faire il va sur la page d’accueil et cherche dans la section des auteurs français. Ensuite il va dans la section consacrée à EZ et trouve l’œuvre qu’il souhaitait. 
 
-Malheureusement il est désappointé de voir que la seule traduction proposée est faite en Allemand. Il décide alors de travailler sur une traduction anglaise  et de la proposer sur le site en cliquant sur le "Plus" en haut à droite. Le site lui demande de s’identifier et ainsi il peut soumettre sa nouvelle traduction dans le formulaire qui apparait à droite du texte originale.
+Malheureusement il est désappointé de voir que la seule traduction proposée est faite en Allemand. Il décide alors de travailler sur une traduction anglaise  et de la proposer sur le site en cliquant sur le "Plus" en haut à droite. Le site lui demande de s’identifier et ainsi il peut soumettre sa nouvelle traduction dans le formulaire qui apparait à droite du texte original.
 
 BLT a du mal à saisir le sens du mot "embrun" utilisé par Zola dans le texte, il peut donc utiliser la recherche de concordance pour l’aider.
 
@@ -20,7 +20,7 @@ Jean M. est un professeur de langue qui enseigne le français aux élèves étra
 
 Jean M. arrive sur le site de Traduxio pour rechercher une traduction anglaise de Germinal. Pour ce faire, il va sur la page d’accueil et cherche dans la section des auteurs français. Ensuite, il va dans la section consacrée à Emile Zola et trouve l’œuvre qu’il cherchait.
 
-Malheureusement, il est désappointé de voir que la seule traduction proposée est faite en Italien. Il décide alors de travailler sur une traduction anglaise, et de la proposer sur le site en cliquant sur le "Plus" en haut à droite. Ainsi, il peut soumettre sa nouvelle traduction dans le formulaire qui apparait à droite du texte originale.
+Malheureusement, il est désappointé de voir que la seule traduction proposée est faite en Italien. Il décide alors de travailler sur une traduction anglaise, et de la proposer sur le site en cliquant sur le "Plus" en haut à droite. Ainsi, il peut soumettre sa nouvelle traduction dans le formulaire qui apparait à droite du texte original.
 
 Jean M. a du mal à traduire l'expression *l'embrun aveuglant des ténèbres*, utilisée par Zola dans le texte. Il lance alors une recherche de concordance avec cette expression, mais ne trouve aucun résultat. Il relance une recherche en simplifiant l'expression et en indiquant simplement *l'embrun aveuglant*. Cette fois-ci, une nouvelle fenêtre apparaît avec un résultat. Il s'agit d'une traduction d'un autre texte en allemand, une langue qu'il connaît bien et dont les racines se rapprochent de la langue anglaise. Il a donc réussi à traduire le sens de l'expression *l'embrun aveuglant des ténèbres*.
 
