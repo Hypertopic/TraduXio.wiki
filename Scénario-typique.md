@@ -1,6 +1,6 @@
 **Traduxio** est un outil de traduction collaboratif où les utilisateurs peuvent consulter et proposer des traductions sur des œuvres originales.
 
-Jean M. est un professeur de langue qui enseigne le français aux élèves étrangers anglophones. Pour son prochain cours, il désire montrer à ses élèves un extrait du livre *Germinal*, d'Emile Zola. Pour les aider à comprendre le texte, il souhaite avoir une version anglaise du texte.
+Jean M. est un professeur de langue qui enseigne le français aux élèves étrangers anglophones. Pour son prochain cours, il désire montrer à ses élèves un extrait du livre *Germinal*, d'Emile Zola. Afin de les aider à mieux comprendre le texte, il souhaite avoir une version anglaise du texte.
 
 Jean M. arrive sur le site de Traduxio pour rechercher une traduction anglaise de Germinal. Pour ce faire, il va sur la page d’accueil et cherche dans la section des auteurs français. Ensuite, il va dans la section consacrée à Emile Zola et trouve l’œuvre qu’il cherchait.
 
