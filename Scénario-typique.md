@@ -22,5 +22,5 @@ Fier de son travail, Jean M. décide de rendre sa traduction visible à tous les
 
 Sources :
 
-* [The Raven (Edgar Allan Poe) - Oeuvre originale, 1845](http://en.wikisource.org/wiki/The_American_Review:_A_Whig_Journal_of_Politics,_Literature,_Art,_and_Science/Volume_01/February_1845/The_Raven)
+* [The Raven (Edgar Allan Poe) - Oeuvre originale](http://en.wikisource.org/wiki/The_American_Review:_A_Whig_Journal_of_Politics,_Literature,_Art,_and_Science/Volume_01/February_1845/The_Raven)
 * [The Raven (Edgar Allan Poe) - Le Corbeau - Traduit en français par Charles Baudelaire](http://fr.wikisource.org/wiki/Le_Corbeau_%28traduit_par_Charles_Baudelaire%29)
