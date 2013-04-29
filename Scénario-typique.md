@@ -14,7 +14,7 @@ Jean M. a du mal à traduire l'expression *Deep into that darkness*, utilisée p
 
 ![Maquette : Concordance](https://utt.mybalsamiq.com/projects/traduxio/Concordance.png)
 
-Fier de son travail, Jean M. décide de rendre sa traduction visible à tous les utilisateurs, en cochant la licence *Attribution - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions 3.0 France*. Ainsi, si un autre utilisateur se retrouvait dans la même situation que lui, il pourrait directement avoir accès à la traduction en français de The Raven, et l'utiliser dans un cadre non commercial.
+Fier de son travail, Jean M. décide de rendre sa traduction visible à tous les utilisateurs, en cochant la licence *Attribution - Pas d’Utilisation Commerciale*. Ainsi, si un autre utilisateur se retrouvait dans la même situation que lui, il pourrait directement avoir accès à la traduction en français de The Raven, et l'utiliser dans un cadre non commercial.
 
 ![Maquette : Modification de la licence](https://utt.mybalsamiq.com/projects/traduxio/Modification de la licence.png)
 
