@@ -6,11 +6,11 @@ Jean M. arrive sur le site de Traduxio pour rechercher une traduction française
 
 ![Accueil](https://utt.mybalsamiq.com/projects/traduxio/Accueil.png)
 
-Malheureusement, il est désappointé de voir que la seule traduction proposée est faite en Portugais. Il décide alors de travailler sur une traduction française, et de la proposer sur le site en cliquant sur le "Plus" en haut à droite. Ainsi, il peut soumettre sa nouvelle traduction dans le formulaire qui apparait à droite du texte original.
+Malheureusement, il est désappointé de voir qu'il n'existe pas de traduction en français, et que les traductions proposées sont faites en Allemand, Espagnol, Portugais, Italien et Arabe. Il décide alors de travailler sur une traduction française, et de la proposer sur le site en cliquant sur le "Plus" en haut à droite. Ainsi, il peut soumettre sa nouvelle traduction dans le formulaire qui apparait à droite du texte original.
 
 ![Affichage Oeuvre](https://utt.mybalsamiq.com/projects/traduxio/Affichage%20Oeuvre.png)
 
-Jean M. a du mal à traduire l'expression *l'embrun aveuglant des ténèbres*, utilisée par Zola dans le texte. Il lance alors une recherche de concordance avec cette expression, mais ne trouve aucun résultat. Il relance une recherche en simplifiant l'expression et en indiquant simplement *l'embrun aveuglant*. Cette fois-ci, un résultat apparaît ; il s'agit d'une traduction d'un autre texte en allemand, une langue qu'il connaît bien et dont les racines se rapprochent de la langue anglaise. Il a donc réussi à traduire le sens de l'expression *l'embrun aveuglant des ténèbres*.
+Jean M. a du mal à traduire l'expression *Deep into that darkness*, utilisée par Edgar Allan Poe dans le texte. Il lance alors une recherche de concordance avec l'expression *Deep into the darkness*. Un résultat apparaît : il s'agit d'une traduction d'un autre texte en allemand, une langue qu'il connaît bien et dont les racines se rapprochent de la langue anglaise. Grâce à cela, il a donc réussi à traduire le sens de l'expression *Deep into that darkness*.
 
 ![Recherche concordance](https://utt.mybalsamiq.com/projects/traduxio/Recherche%20concordance%20maquette.png)
 
