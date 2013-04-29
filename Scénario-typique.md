@@ -14,7 +14,7 @@ Jean M. a du mal à traduire l'expression *Deep into that darkness*, utilisée p
 
 ![Maquette : Concordance](https://utt.mybalsamiq.com/projects/traduxio/Concordance.png)
 
-Fier de son travail, Jean M. décide de rendre sa traduction visible à tous les utilisateurs, en cochant la licence *Attribution - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions 3.0 France*. Ainsi, si un autre utilisateur se retrouvait dans la même situation que lui, il pourrait directement avoir accès à la traduction en anglais de Germinal, et l'utiliser dans un cadre non commercial.
+Fier de son travail, Jean M. décide de rendre sa traduction visible à tous les utilisateurs, en cochant la licence *Attribution - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions 3.0 France*. Ainsi, si un autre utilisateur se retrouvait dans la même situation que lui, il pourrait directement avoir accès à la traduction en français de The Raven, et l'utiliser dans un cadre non commercial.
 
 ![Maquette : Modification de la licence](https://utt.mybalsamiq.com/projects/traduxio/Modification de la licence.png)
 
@@ -22,6 +22,5 @@ Fier de son travail, Jean M. décide de rendre sa traduction visible à tous les
 
 Sources :
 
-* [Germinal (Emile Zola) - Oeuvre originale, 1885](http://beq.ebooksgratuits.com/vents/zola-13.pdf)
-* [Germinal (Emile Zola) - Traduit en anglais par Havelock Ellis, 1894](http://www.jlroberson.org/public_domain/Germinal_Zola.pdf)
-* [Germinal (Emile Zola) - Traduit en allemand par Armin Schwarz, 2012](http://www.doppeltext.com/de/zweisprachige-buecher/s28/zola-germinal/)
+* [The Raven (Edgar Allan Poe) - Oeuvre originale, 1845](http://en.wikisource.org/wiki/The_American_Review:_A_Whig_Journal_of_Politics,_Literature,_Art,_and_Science/Volume_01/February_1845/The_Raven)
+* [The Raven (Edgar Allan Poe) - Le Corbeau - Traduit en français par Charles Baudelaire](http://fr.wikisource.org/wiki/Le_Corbeau_%28traduit_par_Charles_Baudelaire%29)
