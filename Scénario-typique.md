@@ -6,7 +6,14 @@ Jean M. arrive sur le site de Traduxio pour rechercher une traduction française
 
 ![Maquette : Oeuvres (Authentification sur MyBalsamiq requise pour voir l'image)](https://utt.mybalsamiq.com/projects/traduxio/Oeuvres.png)
 
-Malheureusement, il est désappointé de voir qu'il n'existe pas de traduction en français, et que les traductions proposées sont faites en Allemand, Espagnol, Portugais, Italien et Arabe. Il décide alors de travailler sur une traduction française, et de la proposer sur le site en cliquant sur le "Plus" en haut à gauche. Ainsi, il peut soumettre sa nouvelle traduction dans le formulaire qui apparait à droite du texte original.
+Malheureusement, il est désappointé de voir qu'il n'existe pas de traduction en français, et que les traductions proposées sont faites en  Espagnol, Portugais, Italien et Arabe.
+
+![Traduction proposées ](https://utt.mybalsamiq.com/projects/traduxio/Voir%20les%20traductions.png)
+
+Il vérifie les traductions proposées en cliquant sur l'onglet de chacune des traductions : 
+  
+
+ Il décide alors de travailler sur une traduction française, et de la proposer sur le site en cliquant sur le "Plus" en haut à gauche. Ainsi, il peut soumettre sa nouvelle traduction dans le formulaire qui apparait à droite du texte original.
 
 ![Maquette : Créer une traduction (Authentification sur MyBalsamiq requise pour voir l'image)](https://utt.mybalsamiq.com/projects/traduxio/Creer une traduction.png)
 
