@@ -8,10 +8,11 @@ Jean M. arrive sur le site de Traduxio pour rechercher une traduction française
 
 Malheureusement, il est désappointé de voir qu'il n'existe pas de traduction en français, et que les traductions proposées sont faites en  Espagnol, Portugais, Italien et Arabe.
 
-![Traduction proposées ](https://utt.mybalsamiq.com/projects/traduxio/Voir%20les%20traductions.png)
+![Traductions proposées ](https://utt.mybalsamiq.com/projects/traduxio/Voir%20les%20traductions.png)
 
 Il vérifie les traductions proposées en cliquant sur l'onglet de chacune des traductions : 
-![Traduction proposées : Portugais & Espagnol ](https://utt.mybalsamiq.com/projects/traduxio/Voir%20les%20traductions%20-%20Portugais-Espagnol.png)
+
+![Traductions proposées : Portugais & Espagnol ](https://utt.mybalsamiq.com/projects/traduxio/Voir%20les%20traductions%20-%20Portugais-Espagnol.png)
 
  Il décide alors de travailler sur une traduction française, et de la proposer sur le site en cliquant sur le "Plus" en haut à gauche. Ainsi, il peut soumettre sa nouvelle traduction dans le formulaire qui apparait à droite du texte original.
 
