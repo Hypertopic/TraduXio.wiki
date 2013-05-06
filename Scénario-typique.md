@@ -10,7 +10,7 @@ Malheureusement, il est désappointé de voir qu'il n'existe pas de traduction e
 
 ![Traductions proposées ](https://utt.mybalsamiq.com/projects/traduxio/Voir%20les%20traductions.png)
 
-Il vérifie les traductions proposées en cliquant sur l'onglet de chacune des traductions : 
+Il vérifie les traductions proposées en cliquant sur l'onglet de chacune des traductions (Exemple  Traduction Espagnole): 
 
 ![Traductions proposées : Portugais & Espagnol ](https://utt.mybalsamiq.com/projects/traduxio/Voir%20les%20traductions%20-%20Portugais-Espagnol.png)
 
