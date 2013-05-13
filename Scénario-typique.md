@@ -18,7 +18,7 @@ Il décide alors de travailler sur une traduction française, et de la proposer 
 
 ![Maquette : Editer une traduction - 1(Authentification sur MyBalsamiq requise pour voir l'image)](https://utt.mybalsamiq.com/projects/traduxio/Editer une traduction - 1.png)
 
-Jean M. a du mal à traduire l'expression *Deep into that darkness*, utilisée par Edgar Allan Poe dans le texte. Il lance alors une recherche de concordance avec l'expression *Deep into the darkness*. Un résultat apparaît : il s'agit d'une traduction d'un autre texte en allemand, une langue qu'il connaît bien et dont les racines se rapprochent de la langue anglaise. Grâce à cela, il a donc réussi à traduire le sens de l'expression *Deep into that darkness*.
+Jean M. a du mal à traduire l'expression *curious*, utilisée par Edgar Allan Poe dans le texte. Il lance alors une recherche de concordance avec l'expression *curious*. Quatre résultats apparaissent : il s'agit de deux traductions de deux autres textes en français et de deux traductions de The Raven en espagnol et portugais. Grâce à ces langues qu’il connaît bien, il a donc réussi à traduire le sens de l'expression *curious*.
 
 ![Maquette : Concordance (Authentification sur MyBalsamiq requise pour voir l'image)](https://utt.mybalsamiq.com/projects/traduxio/Concordance.png)
 
