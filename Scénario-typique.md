@@ -14,9 +14,9 @@ Il vérifie les traductions proposées en cliquant sur l'onglet de chacune des t
 
 ![Maquette : Voir les traductions - 2 (Authentification sur MyBalsamiq requise pour voir l'image)](https://utt.mybalsamiq.com/projects/traduxio/Voir les traductions - 2.png)
 
- Il décide alors de travailler sur une traduction française, et de la proposer sur le site en cliquant sur le "Plus" en haut à gauche. Ainsi, il peut soumettre sa nouvelle traduction dans le formulaire qui apparait à droite du texte original.
+Il décide alors de travailler sur une traduction française, et de la proposer sur le site en cliquant sur le "Plus" en haut à gauche. Ainsi, il peut soumettre sa nouvelle traduction dans le formulaire qui apparait à droite du texte original.
 
-![Maquette : Créer une traduction (Authentification sur MyBalsamiq requise pour voir l'image)](https://utt.mybalsamiq.com/projects/traduxio/Creer une traduction.png)
+![Maquette : Editer une traduction - 1(Authentification sur MyBalsamiq requise pour voir l'image)](https://utt.mybalsamiq.com/projects/traduxio/Editer une traduction - 1.png)
 
 Jean M. a du mal à traduire l'expression *Deep into that darkness*, utilisée par Edgar Allan Poe dans le texte. Il lance alors une recherche de concordance avec l'expression *Deep into the darkness*. Un résultat apparaît : il s'agit d'une traduction d'un autre texte en allemand, une langue qu'il connaît bien et dont les racines se rapprochent de la langue anglaise. Grâce à cela, il a donc réussi à traduire le sens de l'expression *Deep into that darkness*.
 
