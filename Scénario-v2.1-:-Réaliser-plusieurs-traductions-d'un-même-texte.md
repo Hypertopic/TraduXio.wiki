@@ -4,7 +4,7 @@ Chacun d'eux réalisera sa propre traduction, l'enseignant les évaluera et choi
 
 ### Prérequis
 Les élèves doivent disposer d'un compte, et d'être connecté, ce qui leur permettra d'ajouter des traductions. 
-L’œuvre choisie à traduire en francais est _The Raven_ (Edgar Allan Poe) 
+L’œuvre choisie à traduire en français est _The Raven_ (Edgar Allan Poe) 
 
 ### Scénario
 Chaque élève va consulter l’œuvre original et ajoute sa traduction. 
