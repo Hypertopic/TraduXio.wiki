@@ -7,6 +7,6 @@ Les élèves doivent disposer d'un compte, et d'être connecté, ce qui leur per
 L’œuvre choisie à traduire en francais est _The Raven_ (Edgar Allan Poe) 
 
 ### Scénario
-Chaque élève va consulter l’œuvre original et ajoute leur traduction. 
-Ils réalisent ensuite la traduction durant un temps donné et sauvegarde celui-ci à la fin de l'évaluation.
+Chaque élève va consulter l’œuvre original et ajoute sa traduction. 
+Ils réalisent ensuite la traduction durant un temps donné et sauvegardent celle-ci à la fin de l'évaluation.
 Une fois l'évaluation terminée, l'enseignant consulte en même temps l'ensemble des traductions disposés en accordéon afin de les comparer. 
