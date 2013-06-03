@@ -19,9 +19,6 @@ Il décide alors de travailler sur une traduction française, et de la proposer 
 ![Maquette : Guide (4)](https://utt.mybalsamiq.com/projects/traduxio/Guide - 4.png)
 
 Lors de sa traduction, il se rend compte que certains blocs doivent être fusionnés pour que le texte ait un sens. Il peut le faire simplement en cliquant sur un bouton "Fusionner".
-
-![Maquette : Guide (4)](https://utt.mybalsamiq.com/projects/traduxio/Guide - 5.png)
-
 Jean M. a du mal à traduire l'expression *curious*, utilisée par Edgar Allan Poe dans le texte.
 Il lance alors une recherche de concordance avec l'expression *curious*.
 
