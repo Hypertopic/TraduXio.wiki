@@ -14,8 +14,8 @@ Si besoin, un niveau inférieur donnera l'étape dans le guide : **/tour/1** **/
 Pointe sur la liste des oeuvres [Maquette](https://utt.mybalsamiq.com/projects/traduxio/Oeuvres%20-%201)
 
 
-### /concordance/Lune
-Pointe sur la concordance du mot "Lune" [Maquette](https://utt.mybalsamiq.com/projects/traduxio/Concordance)
+### /concordance?q=Lune&l=french
+Pointe sur la concordance du mot "Lune" dans la langue française [Maquette](https://utt.mybalsamiq.com/projects/traduxio/Concordance)
 
 ### /work/3dadz42
 Pointe sur l'oeuvre définie par l'UUID 3dadz42 [Maquette](https://utt.mybalsamiq.com/projects/traduxio/Voir%20les%20traductions%20-%201)
