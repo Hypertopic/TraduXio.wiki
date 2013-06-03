@@ -24,8 +24,8 @@ Pointe sur l'oeuvre avec la traduction de FrançoisJ ouverte.
 #### /work/3dadz42#FrançoisJ&JoséR
 Pointe sur l'oeuvre avec la traduction de FrançoisJ ouverte mais aussi celle de JoséR.
 
-### Cas particuliers
-* Concernant la création d'une nouvelle traduction, le système générera un UUID et pointera directement sur /work/azeaze221 en mode édition/nouvelle traduction.
+#### Cas particuliers
+* Concernant la création d'une nouvelle traduction, le système générera un UUID et pointera directement sur **/work/azeaze221** en mode édition/nouvelle traduction.
 * Concernant l'édition d'une traduction existante, ce sera un mode qui ne changera pas l'URI.
 * Concernant le choix de licence, ce sera un mode qui ne changera pas l'URI.
 
