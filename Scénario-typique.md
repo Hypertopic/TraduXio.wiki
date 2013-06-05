@@ -30,7 +30,7 @@ Quatre résultats apparaissent : il s'agit de deux traductions de deux autres te
 
 Fier de son travail, Jean M. décide de rendre sa traduction visible à tous les utilisateurs, en choisissant la licence *Attribution - Pas d’Utilisation Commerciale 3.0 France*. Ainsi, si un autre utilisateur se retrouvait dans la même situation que lui, il pourrait directement avoir accès à la traduction en français de The Raven, et l'utiliser dans un cadre non commercial.
 
-![Maquette : Guide (6)](https://utt.mybalsamiq.com/mockups/942151.png?key=69dcad190cf701ff62f74a6361953b40483d957e)
+![Maquette : Guide (6)](https://utt.mybalsamiq.com/mockups/849929.png?key=69dcad190cf701ff62f74a6361953b40483d957e)
 
 ***
 
