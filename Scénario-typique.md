@@ -4,7 +4,7 @@ Jean M. est un professeur de langue qui enseigne l'anglais dans une université 
 
 Jean M. arrive sur le site de Traduxio pour rechercher une traduction française de The Raven. Pour ce faire, il va sur la page d’accueil et cherche dans la section des auteurs anglais. Ensuite, il va dans la section consacrée à Edgar Allan Poe et trouve l’œuvre qu’il cherchait.
 
-![Maquette : Guide (1)](https://utt.mybalsamiq.com/projects/traduxio/Guide - 1.png)
+![Maquette : Guide (1)](https://utt.mybalsamiq.com/mockups/928377.png?key=69dcad190cf701ff62f74a6361953b40483d957e)
 
 Malheureusement, il est désappointé de voir qu'il n'existe pas de traduction en français, et que les traductions proposées sont faites en  Espagnol, Portugais, Italien et Arabe.
 
