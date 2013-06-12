@@ -31,3 +31,6 @@ Pointe sur l'oeuvre avec la traduction de FrançoisJ ouverte mais aussi celle de
 
 ### /abuse
 Pointe sur la page pour signaler un abus [Maquette](https://utt.mybalsamiq.com/projects/traduxio/Signaler%20un%20abus)
+
+#### /mytranslations 
+Pointe sur la page contenant la liste des textes sur lesquels l'utilisateur a travaillé ou travaille actuellement. 
