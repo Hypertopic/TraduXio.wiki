@@ -29,6 +29,10 @@ Plan :
     - Page "[Modification de la licence d'une traduction - mode privé](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20traduction%20-%20mode%20privé)"
     - Page "[Modification de la licence d'une oeuvre - mode public](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20traduction%20-%20mode%20public)"
 - Tests de recette
+    - [Compare Translation](https://github.com/benel/TraduXio/blob/couchdb/spec/features/Compare_translations.rb)
+    - [Copyright translations](https://github.com/benel/TraduXio/blob/couchdb/spec/features/Copyright_translations.rb)
+    - [Create translation](https://github.com/benel/TraduXio/blob/couchdb/spec/features/Create_translation.rb)
+    - [Search Concordance](https://github.com/benel/TraduXio/blob/couchdb/spec/features/Search_concordance.rb)
 
 Conclusion :
 
