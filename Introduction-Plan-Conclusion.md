@@ -1,11 +1,11 @@
-Introduction :
+### Introduction :
 
 - Présentation du projet V1
 - Présentation du projet V2 et V2.1
 - Présentation de l'équipe
 - Présentation des techniques de collaborations misent en places
 
-Plan :
+### Plan :
 
 - Le besoin du client
 
@@ -48,6 +48,6 @@ Plan :
     - [Tests de performance](https://github.com/benel/TraduXio/wiki/Tests-de-performance) 
 
 
-Conclusion :
+### Conclusion :
 
 - Ce qu'il reste à faire
