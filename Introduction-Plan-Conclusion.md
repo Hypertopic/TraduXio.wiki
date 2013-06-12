@@ -51,3 +51,4 @@
 ### Conclusion :
 
 - Ce qu'il reste à faire
+- Ressenti sur le projet
