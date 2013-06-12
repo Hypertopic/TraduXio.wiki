@@ -23,7 +23,7 @@ Plan :
     - Page "[Guide](https://utt.mybalsamiq.com/projects/traduxio/v2.0%20-%20Signaler%20un%20abus)"
 - Amélioration avec la Version 2.1
     - Page "[Voir une traduction en collaboration](https://utt.mybalsamiq.com/projects/traduxio/v2.1%20-%20Voir%20une%20traduction)"
-    - Page "[https://utt.mybalsamiq.com/projects/traduxio/v2.1%20-%20Editer%20une%20traduction](Editer une traduction en collaboration)"
+    - Page "[Editer une traduction en collaboration](https://utt.mybalsamiq.com/projects/traduxio/v2.1%20-%20Editer%20une%20traduction)"
     - Page "[Modification de la licence d'une oeuvre - mode privé](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20oeuvre%20-%20mode%20privé)"
     - Page "[Modification de la licence d'une oeuvre - mode public](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20oeuvre%20-%20mode%20public)"
     - Page "[Modification de la licence d'une traduction - mode privé](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20traduction%20-%20mode%20privé)"
