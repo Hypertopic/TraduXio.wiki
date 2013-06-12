@@ -3,6 +3,6 @@ Le résultat obtenu est une palette de couleur cohérente à utiliser pour l'ens
 
 ![Palette graphique](http://i.imgur.com/pd79usD.png)
 
-Un exemple de page (fictive, ne correspondant à la future interface de Traduxio) serait le suivant :
+Un exemple de page (fictive, ne correspondant pas à la future interface de Traduxio) serait le suivant :
 
 ![exemple de page](http://i.imgur.com/mkVXaYq.png)
