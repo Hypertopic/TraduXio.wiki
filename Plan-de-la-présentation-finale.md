@@ -14,8 +14,16 @@
 
 * Maquettes
     * Page "[Accueil](https://utt.mybalsamiq.com/mockups/910389.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Identification forte du site grâce à la répétition du nom du site dans la barre principale ainsi que dans le corps de la page
+         * Décomposition du site à travers ses fonctions principales
+         * Navigation à base d'onglets
+         * Accès au guide
     * Page "[Oeuvre](https://utt.mybalsamiq.com/mockups/910415.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Tri des œuvres par langues et auteur
     * Page "[Ajouter une oeuvre](https://utt.mybalsamiq.com/mockups/928347.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Refonte de l'interface
+         * Guidage de l'utilisateur pour entrer les informations relatives à la création de l'oeuvre
+         * Aperçu du découpage en bloc du texte saisi
     * Page "[Voir les traductions](https://utt.mybalsamiq.com/mockups/910346.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
     * Page "[Ajouter une traduction](https://utt.mybalsamiq.com/mockups/892287.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
     * Page "[Concordance](https://utt.mybalsamiq.com/mockups/824799.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
