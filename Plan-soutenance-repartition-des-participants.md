@@ -23,7 +23,7 @@ _Partie 3_
 ***
 _Partie 4_
 
-* Maquettes
+* Maquettes - partie A
     * Page "[Accueil](https://utt.mybalsamiq.com/mockups/910389.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
     * Page "[Oeuvre](https://utt.mybalsamiq.com/mockups/910415.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
     * Page "[Ajouter une oeuvre](https://utt.mybalsamiq.com/mockups/928347.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
@@ -34,7 +34,7 @@ _Partie 4_
 _Partie 4_
 ***
 _Partie 5_
-
+* Maquettes - partie B
     * Page "[Éditer une traduction](https://utt.mybalsamiq.com/mockups/855578.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
     * Page "[Éditer la licence](https://utt.mybalsamiq.com/mockups/951062.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
     * Page "[Signaler un abus](https://utt.mybalsamiq.com/mockups/910422.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
@@ -43,6 +43,7 @@ _Partie 5_
 _Partie 5_
 ***
 _Partie 6_
+
 * Amélioration avec la Version 2.1
     * Page "[Voir une traduction en collaboration](https://utt.mybalsamiq.com/mockups/941973.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
     * Page "[Editer une traduction en collaboration](https://utt.mybalsamiq.com/mockups/892283.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
