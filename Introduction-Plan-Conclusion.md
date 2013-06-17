@@ -30,7 +30,7 @@
     - Page "[Modification de la licence d'une oeuvre - mode privé](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20oeuvre%20-%20mode%20privé)"
     - Page "[Modification de la licence d'une oeuvre - mode public](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20oeuvre%20-%20mode%20public)"
     - Page "[Modification de la licence d'une traduction - mode privé](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20traduction%20-%20mode%20privé)"
-    - Page "[Modification de la licence d'une oeuvre - mode public](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20traduction%20-%20mode%20public)"
+    - Page "[Modification de la licence d'une traduction - mode public](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20traduction%20-%20mode%20public)"
 
 - Charte graphique
     - [La charte](https://github.com/benel/TraduXio/wiki/Charte-graphique)
