@@ -36,7 +36,7 @@
 
 * [FAQ](https://github.com/benel/TraduXio/wiki/FAQ)
 
-* Tests de recette
+* [Tests de recette](https://github.com/benel/TraduXio/wiki/Tests-de-recette)
 
 ## Conclusion
 
