@@ -34,9 +34,7 @@
 
 * [Charte graphique](https://github.com/benel/TraduXio/wiki/Charte-graphique)
 
-* [FAQ](https://github.com/benel/TraduXio/wiki/FAQ)
-
-* [Tests de recette](https://github.com/benel/TraduXio/wiki/Tests-de-recette)
+* [FAQ (et tests de recette)](https://github.com/benel/TraduXio/wiki/FAQ)
 
 ## Conclusion
 
