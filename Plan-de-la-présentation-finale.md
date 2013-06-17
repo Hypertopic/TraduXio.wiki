@@ -39,18 +39,31 @@
          * Ajout des informations légales nécessaires pour le respect du droit d'auteur en ce qui concerne la citation
          * Colonne de gauche pour le résultat de la recherche, colonne du centrale pour la traduction du bloc contenant le mot recherché, colonne de droite pour les informations relatives aux deux textes (oeuvre originale en premier puis traduction)
     * Page "[Éditer une traduction](https://utt.mybalsamiq.com/mockups/855578.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Semblable au mode d'édition
     * Page "[Éditer la licence](https://utt.mybalsamiq.com/mockups/951062.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Guidage de l'utilisateur dans le choix de la licence et redirection vers un descriptif plus détaillé
     * Page "[Signaler un abus](https://utt.mybalsamiq.com/mockups/910422.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Pas de changement majeur
     * Page "[Guide](https://utt.mybalsamiq.com/mockups/928377.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Démonstration des différentes fonctionnalités accessibles à l'utilisateur
+         * Suivi du scénario typique d'utilisation du site
+         * Disponible depuis l'acceuil
 
 * Amélioration avec la Version 2.1
     * Page "[Voir une traduction en collaboration](https://utt.mybalsamiq.com/mockups/941973.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Ajout de fonctionnalités de collaboration
+         * Visualisation des collaborateurs présents et du bloc qu'ils consultent (code couleur)
     * Page "[Editer une traduction en collaboration](https://utt.mybalsamiq.com/mockups/892283.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Visualisation des zones de travail de chacun
     * Page "[Modification de la licence d'une oeuvre - mode privé](https://utt.mybalsamiq.com/mockups/936663.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Définition des accès à l'oeuvre
+         * Changement privé/public
     * Page "[Modification de la licence d'une oeuvre - mode public](https://utt.mybalsamiq.com/mockups/942169.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Affichage des informations nécessaire à la définition de la licence
     * Page "[Modification de la licence d'une traduction - mode privé](https://utt.mybalsamiq.com/mockups/936682.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Affichage des informations nécessaire à la définition de la licence
     * Page "[Modification de la licence d'une traduction - mode public](https://utt.mybalsamiq.com/mockups/942151.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
-
+         * Affichage des informations nécessaire à la définition de la licence
 * [FAQ (et tests de recette)](https://github.com/benel/TraduXio/wiki/FAQ)
 
 * [Charte graphique](https://github.com/benel/TraduXio/wiki/Charte-graphique)
