@@ -15,24 +15,24 @@
    - [Le scénario typique](https://github.com/benel/TraduXio/wiki/Sc%C3%A9nario-typique)
 
 - Maquettes
-    - Page "[Accueil](https://utt.mybalsamiq.com/projects/traduxio/v2.0%20-%20Accueil)"
-    - Page "[Oeuvre](https://utt.mybalsamiq.com/projects/traduxio/v2.0%20-%20Oeuvres%20-%201)"
-    - Page "[Ajouter une oeuvre](https://utt.mybalsamiq.com/projects/traduxio/v2.0%20-%20Ajouter%20une%20oeuvre)"
-    - Page "[Voir les traductions](https://utt.mybalsamiq.com/projects/traduxio/v2.0%20-%20Voir%20les%20traductions%20-%201)"
-    - Page "[Ajouter une traduction](https://utt.mybalsamiq.com/projects/traduxio/v2.0%20-%20Creer%20une%20traduction%20-%201)"
-    - Page "[Concordance](https://utt.mybalsamiq.com/projects/traduxio/v2.0%20-%20Concordance)"
-    - Page "[Éditer une traduction](https://utt.mybalsamiq.com/projects/traduxio/v2.0%20-%20Editer%20une%20traduction)"
-    - Page "[Éditer la licence](https://utt.mybalsamiq.com/projects/traduxio/V2.0%20-%20Modification%20de%20la%20licence%20d%20une%20traduction)"
-    - Page "[Signaler un abus](https://utt.mybalsamiq.com/projects/traduxio/v2.0%20-%20Signaler%20un%20abus)"
-    - Page "[Guide](https://utt.mybalsamiq.com/projects/traduxio/v2.0%20-%20Signaler%20un%20abus)"
+    - Page "[Accueil](https://utt.mybalsamiq.com/mockups/910389.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Oeuvre](https://utt.mybalsamiq.com/mockups/910415.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Ajouter une oeuvre](https://utt.mybalsamiq.com/mockups/928347.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Voir les traductions](https://utt.mybalsamiq.com/mockups/910346.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Ajouter une traduction](https://utt.mybalsamiq.com/mockups/892287.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Concordance](https://utt.mybalsamiq.com/mockups/824799.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Éditer une traduction](https://utt.mybalsamiq.com/mockups/855578.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Éditer la licence](https://utt.mybalsamiq.com/mockups/951062.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Signaler un abus](https://utt.mybalsamiq.com/mockups/910422.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Guide](https://utt.mybalsamiq.com/mockups/928377.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
 
 - Amélioration avec la Version 2.1
-    - Page "[Voir une traduction en collaboration](https://utt.mybalsamiq.com/projects/traduxio/v2.1%20-%20Voir%20une%20traduction)"
-    - Page "[Editer une traduction en collaboration](https://utt.mybalsamiq.com/projects/traduxio/v2.1%20-%20Editer%20une%20traduction)"
-    - Page "[Modification de la licence d'une oeuvre - mode privé](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20oeuvre%20-%20mode%20privé)"
-    - Page "[Modification de la licence d'une oeuvre - mode public](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20oeuvre%20-%20mode%20public)"
-    - Page "[Modification de la licence d'une traduction - mode privé](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20traduction%20-%20mode%20privé)"
-    - Page "[Modification de la licence d'une traduction - mode public](https://utt.mybalsamiq.com/projects/traduxio/V2.1%20-%20Modification%20de%20la%20licence%20d%20une%20traduction%20-%20mode%20public)"
+    - Page "[Voir une traduction en collaboration](https://utt.mybalsamiq.com/mockups/941973.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Editer une traduction en collaboration](https://utt.mybalsamiq.com/mockups/892283.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Modification de la licence d'une oeuvre - mode privé](https://utt.mybalsamiq.com/mockups/936663.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Modification de la licence d'une oeuvre - mode public](https://utt.mybalsamiq.com/mockups/942169.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Modification de la licence d'une traduction - mode privé](https://utt.mybalsamiq.com/mockups/936682.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    - Page "[Modification de la licence d'une traduction - mode public](https://utt.mybalsamiq.com/mockups/942151.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
 
 - Charte graphique
     - [La charte](https://github.com/benel/TraduXio/wiki/Charte-graphique)
