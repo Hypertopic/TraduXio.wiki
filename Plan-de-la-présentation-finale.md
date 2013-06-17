@@ -32,9 +32,9 @@
     * Page "[Modification de la licence d'une traduction - mode privé](https://utt.mybalsamiq.com/mockups/936682.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
     * Page "[Modification de la licence d'une traduction - mode public](https://utt.mybalsamiq.com/mockups/942151.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
 
-* [Charte graphique](https://github.com/benel/TraduXio/wiki/Charte-graphique)
-
 * [FAQ (et tests de recette)](https://github.com/benel/TraduXio/wiki/FAQ)
+
+* [Charte graphique](https://github.com/benel/TraduXio/wiki/Charte-graphique)
 
 ## Conclusion
 
