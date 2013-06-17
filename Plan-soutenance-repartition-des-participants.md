@@ -1,3 +1,4 @@
+***
 _Partie 1_
 ### Introduction
 
@@ -70,5 +71,5 @@ _Partie 8_
 * Ce qu'il reste à faire
 * Ressenti sur le projet
 
-_Partie 7_
+_Partie 8_
 ***
