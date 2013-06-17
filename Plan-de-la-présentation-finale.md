@@ -25,8 +25,19 @@
          * Guidage de l'utilisateur pour entrer les informations relatives à la création de l'oeuvre
          * Aperçu du découpage en bloc du texte saisi
     * Page "[Voir les traductions](https://utt.mybalsamiq.com/mockups/910346.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Disposition en soufflets rétractables
+         * Possibilité d'afficher plusieurs traductions pour la même oeuvre
+         * Regroupement des différentes options sur les oeuvres/traductions
+         * Identification des traductions selon la langue et non un drapeau
+         * Logo des licences
     * Page "[Ajouter une traduction](https://utt.mybalsamiq.com/mockups/892287.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Soufflet de création d'une traduction
+         * Fusion/Séparation des blocs de texte à traduire
+         * Edition de la licence
     * Page "[Concordance](https://utt.mybalsamiq.com/mockups/824799.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+         * Réorganisation des informations
+         * Ajout des informations légales nécessaires pour le respect du droit d'auteur en ce qui concerne la citation
+         * Colonne de gauche pour le résultat de la recherche, colonne du centrale pour la traduction du bloc contenant le mot recherché, colonne de droite pour les informations relatives aux deux textes (oeuvre originale en premier puis traduction)
     * Page "[Éditer une traduction](https://utt.mybalsamiq.com/mockups/855578.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
     * Page "[Éditer la licence](https://utt.mybalsamiq.com/mockups/951062.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
     * Page "[Signaler un abus](https://utt.mybalsamiq.com/mockups/910422.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
