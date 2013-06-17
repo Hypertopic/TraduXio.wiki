@@ -1,1 +1,0 @@
-Expliquer l'intérêt des tests de recette, et lier avec la FAQ
