@@ -1,28 +1,27 @@
-### Introduction :
+# Introduction
 
-- Présentation du projet V1
-- Présentation du projet V2 et V2.1 ([Tests de performance](https://github.com/benel/TraduXio/wiki/Tests-de-performance))
-- Présentation de l'équipe
-- Présentation des techniques de collaboration mises en place
+* Présentation du projet V1
+* Présentation du projet V2 et V2.1 ([Tests de performance](https://github.com/benel/TraduXio/wiki/Tests-de-performance))
+* Présentation de l'équipe
+* Présentation des techniques de collaboration mises en place
 
-### Plan :
+# Plan
 
-- Le besoin du client
+* Le besoin du client
+* Transcription du besoin en un scénario typique
+    * [Le scénario typique](https://github.com/benel/TraduXio/wiki/Sc%C3%A9nario-typique)
 
-- Transcription du besoin en un scénario typique
-   - [Le scénario typique](https://github.com/benel/TraduXio/wiki/Sc%C3%A9nario-typique)
-
-- Maquettes
-    - Page "[Accueil](https://utt.mybalsamiq.com/mockups/910389.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
-    - Page "[Oeuvre](https://utt.mybalsamiq.com/mockups/910415.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
-    - Page "[Ajouter une oeuvre](https://utt.mybalsamiq.com/mockups/928347.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
-    - Page "[Voir les traductions](https://utt.mybalsamiq.com/mockups/910346.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
-    - Page "[Ajouter une traduction](https://utt.mybalsamiq.com/mockups/892287.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
-    - Page "[Concordance](https://utt.mybalsamiq.com/mockups/824799.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
-    - Page "[Éditer une traduction](https://utt.mybalsamiq.com/mockups/855578.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
-    - Page "[Éditer la licence](https://utt.mybalsamiq.com/mockups/951062.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
-    - Page "[Signaler un abus](https://utt.mybalsamiq.com/mockups/910422.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
-    - Page "[Guide](https://utt.mybalsamiq.com/mockups/928377.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+* Maquettes
+    * Page "[Accueil](https://utt.mybalsamiq.com/mockups/910389.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    * Page "[Oeuvre](https://utt.mybalsamiq.com/mockups/910415.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    * Page "[Ajouter une oeuvre](https://utt.mybalsamiq.com/mockups/928347.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    * Page "[Voir les traductions](https://utt.mybalsamiq.com/mockups/910346.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    * Page "[Ajouter une traduction](https://utt.mybalsamiq.com/mockups/892287.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    * Page "[Concordance](https://utt.mybalsamiq.com/mockups/824799.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    * Page "[Éditer une traduction](https://utt.mybalsamiq.com/mockups/855578.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    * Page "[Éditer la licence](https://utt.mybalsamiq.com/mockups/951062.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    * Page "[Signaler un abus](https://utt.mybalsamiq.com/mockups/910422.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
+    * Page "[Guide](https://utt.mybalsamiq.com/mockups/928377.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
 
 - Amélioration avec la Version 2.1
     - Page "[Voir une traduction en collaboration](https://utt.mybalsamiq.com/mockups/941973.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
