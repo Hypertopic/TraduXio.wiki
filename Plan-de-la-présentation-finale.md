@@ -4,9 +4,11 @@ _Partie 1_
 
 * Présentation du projet V1
 * Présentation du projet V2 et V2.1 ([Tests de performance](https://github.com/benel/TraduXio/wiki/Tests-de-performance))
+
 _Partie 1_
 ***
 _Partie 2_
+
 * Présentation de l'équipe
 * Présentation des techniques de collaboration mises en place
 
