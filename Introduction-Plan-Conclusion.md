@@ -3,7 +3,7 @@
 - Présentation du projet V1
 - Présentation du projet V2 et V2.1
 - Présentation de l'équipe
-- Présentation des techniques de collaborations misent en places
+- Présentation des techniques de collaborations mises en places
 
 ### Plan :
 
