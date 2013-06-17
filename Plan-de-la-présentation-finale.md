@@ -1,10 +1,18 @@
+***
+_Partie 1_
 ## Introduction
 
 * Présentation du projet V1
 * Présentation du projet V2 et V2.1 ([Tests de performance](https://github.com/benel/TraduXio/wiki/Tests-de-performance))
+_Partie 1_
+***
+_Partie 2_
 * Présentation de l'équipe
 * Présentation des techniques de collaboration mises en place
 
+_Partie 2_
+***
+_Partie 3_
 ## Plan
 
 * Le besoin du client
@@ -12,7 +20,11 @@
 * Transcription du besoin en un scénario typique
     * [Le scénario typique](https://github.com/benel/TraduXio/wiki/Sc%C3%A9nario-typique)
 
-* Maquettes
+_Partie 3_
+***
+_Partie 4_
+
+* Maquettes - A
     * Page "[Accueil](https://utt.mybalsamiq.com/mockups/910389.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
          * Identification forte du site grâce à la répétition du nom du site dans la barre principale ainsi que dans le corps de la page
          * Décomposition du site à travers ses fonctions principales
@@ -34,6 +46,10 @@
          * Soufflet de création d'une traduction
          * Fusion/Séparation des blocs de texte à traduire
          * Edition de la licence
+_Partie 4_
+***
+_Partie 5_
+* Maquettes - B
     * Page "[Concordance](https://utt.mybalsamiq.com/mockups/824799.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
          * Réorganisation des informations
          * Ajout des informations légales nécessaires pour le respect du droit d'auteur en ce qui concerne la citation
@@ -48,6 +64,10 @@
          * Démonstration des différentes fonctionnalités accessibles à l'utilisateur
          * Suivi du scénario typique d'utilisation du site
          * Disponible depuis l'acceuil
+
+_Partie 5_
+***
+_Partie 6_
 
 * Amélioration avec la Version 2.1
     * Page "[Voir une traduction en collaboration](https://utt.mybalsamiq.com/mockups/941973.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
@@ -64,11 +84,21 @@
          * Affichage des informations nécessaire à la définition de la licence
     * Page "[Modification de la licence d'une traduction - mode public](https://utt.mybalsamiq.com/mockups/942151.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
          * Affichage des informations nécessaire à la définition de la licence
+_Partie 6_
+***
+_Partie 7_
 * [FAQ (et tests de recette)](https://github.com/benel/TraduXio/wiki/FAQ)
 
 * [Charte graphique](https://github.com/benel/TraduXio/wiki/Charte-graphique)
+
+_Partie 7_
+***
+_Partie 8_
 
 ## Conclusion
 
 * Ce qu'il reste à faire
 * Ressenti sur le projet
+
+_Partie 8_
+***
