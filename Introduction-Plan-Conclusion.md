@@ -2,6 +2,8 @@
 
 - Présentation du projet V1
 - Présentation du projet V2 et V2.1
+- Performance
+    - [Tests de performance](https://github.com/benel/TraduXio/wiki/Tests-de-performance) 
 - Présentation de l'équipe
 - Présentation des techniques de collaboration mises en place
 
@@ -39,14 +41,6 @@
    - [La FAQ](https://github.com/benel/TraduXio/wiki/FAQ)
 
 - Tests de recette
-    - [Compare Translation](https://github.com/benel/TraduXio/blob/couchdb/spec/features/Compare_translations.rb)
-    - [Copyright translations](https://github.com/benel/TraduXio/blob/couchdb/spec/features/Copyright_translations.rb)
-    - [Create translation](https://github.com/benel/TraduXio/blob/couchdb/spec/features/Create_translation.rb)
-    - [Search Concordance](https://github.com/benel/TraduXio/blob/couchdb/spec/features/Search_concordance.rb)
-
-- Performance
-    - [Tests de performance](https://github.com/benel/TraduXio/wiki/Tests-de-performance) 
-
 
 ### Conclusion :
 
