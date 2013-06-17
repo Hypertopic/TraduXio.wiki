@@ -1,4 +1,4 @@
-## 1. L’œuvre que j'ai traduite n'apparaît pas dans la liste des œuvres disponibles.
+### 1. L’œuvre que j'ai traduite n'apparaît pas dans la liste des œuvres disponibles.
 
 * Les œuvres non libres de droit n’apparaissent pas dans la liste des œuvres disponibles pour des raisons de droit d'auteur. 
 
@@ -6,7 +6,7 @@
     
 * Vous pouvez par contre consulter vos propres traductions dans l'onglet "Mes Traductions", et votre traduction sera disponible dans la concordance (extrait court, non régi par le droit d'auteur).
 
-## 2. La traduction n'apparaît pas dans la liste des traductions de l’œuvre.
+### 2. La traduction n'apparaît pas dans la liste des traductions de l’œuvre.
 
 * Par défaut, les nouvelles traductions sont privées, et ne sont donc pas visibles. Pour rendre une traduction visible par tous, il suffit de changer la licence de la traduction.
 ![Exemple passage en licence publique](http://i.imgur.com/z6rewTO.png)
