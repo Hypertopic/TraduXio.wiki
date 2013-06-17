@@ -46,9 +46,11 @@ _Partie 4_
          * Soufflet de création d'une traduction
          * Fusion/Séparation des blocs de texte à traduire
          * Edition de la licence
+
 _Partie 4_
 ***
 _Partie 5_
+
 * Maquettes - B
     * Page "[Concordance](https://utt.mybalsamiq.com/mockups/824799.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
          * Réorganisation des informations
@@ -84,6 +86,7 @@ _Partie 6_
          * Affichage des informations nécessaire à la définition de la licence
     * Page "[Modification de la licence d'une traduction - mode public](https://utt.mybalsamiq.com/mockups/942151.png?key=69dcad190cf701ff62f74a6361953b40483d957e)"
          * Affichage des informations nécessaire à la définition de la licence
+
 _Partie 6_
 ***
 _Partie 7_
