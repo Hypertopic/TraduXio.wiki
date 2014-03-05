@@ -8,18 +8,23 @@ Features
 --------
 
 [[texts.png|frame|width=640px]]
+
 A "texts-base" rather than a "data-base".
 
 [[translations.png|frame|width=640px]][[translations_gr.png|frame|width=640px]]
+
 Translate parts of an original text with your team (or on your own).
 
 [[concordance.png|frame|width=640px]][[concordance_gr.png|frame|width=640px]]
+
 Check the on-site concordance for context-dependent phrases.
 
 [[translations_gr2.png|frame|width=640px]]
+
 Compare different translations of the same text.
 
 [[copyrights.png|frame|width=640px]]
+
 Protect copyrights.
 
 Note: Those figures are design mockups. Core features are already [in production](http://traduxio.hypertopic.org/). Check the [roadmap](https://github.com/benel/TraduXio/issues/milestones) for more details of what is to be done.
