@@ -32,7 +32,7 @@ Compare different translations of the same text.
 Protect copyrights.
 
 ---
-Note: Those figures are design mockups. Core features are already [in production](http://traduxio.hypertopic.org/). Check the [roadmap](https://github.com/benel/TraduXio/issues/milestones) for more details of what is to be done.
+Note: Those figures are design mockups. Core features are already [in production](http://traduxio.hypertopic.org/). Check the [roadmap](https://github.com/benel/TraduXio/milestones) for more details of what is to be done.
 
 Freedom
 -------
