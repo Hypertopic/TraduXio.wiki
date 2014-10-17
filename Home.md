@@ -54,7 +54,7 @@ Credits
 
 **Design**: Aurélien Bénel, Diana Zambon.
 
-**Development**: Diana Zambon, Franck Eyraud, Aurélien Bénel.
+**Development**: Diana Zambon, Franck Eyraud, Aurélien Bénel, Alexis Deprez.
 
 **Fund raising & community building**: Any Freitas.
 
