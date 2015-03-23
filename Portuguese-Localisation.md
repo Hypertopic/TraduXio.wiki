@@ -1,7 +1,7 @@
 ```json
 
     "i_analyze_compare": "Analisar e comparar",
-    "i_participative_translation": "Tradução colaborativa de textos cultuais",
+    "i_participative_translation": "Tradução colaborativa de textos culturais",
     "i_traduxio_description": "TraduXio é uma ferramenta collaborativa para os tradutores de textos culturais.",
     "i_analyze_compare_description": "TraduXio met à votre disposition la possibilité d'analyser et de comparer les traductions d'une même œuvre, mais également de conserver toutes vos contributions.",
     "i_choose_license": "Choisissez votre licence",
@@ -12,8 +12,8 @@
     "i_work_together_description": "TraduXio propose un environnement collaboratif. Il comprend un outil de traduction permettant à plusieurs collaborateurs de traduire une même œuvre en simultané.",
     "i_start": "Commencer",
     
-    "i_works": "Œuvres",
-    "i_my_translations": "Mes traductions",
+    "i_works": "Obras",
+    "i_my_translations": "Minhas traduções",
     "i_concordance": "Concordance",
     
     "i_about": "À propos de",
@@ -24,10 +24,10 @@
     "i_at_page_": "à la page :",
     "i_wrong_ref": "Référence erronée ou manquante (auteur, éditeur, licence...)",
     "i_protected_work": "Diffusion d'une œuvre protégée non-assimilable à une citation courte",
-    "i_details": "Détails",
+    "i_details": "Detalhes",
     "i_optional_details_": "Détails (optionnel) :",
     "i_optional": "optionnel",
-    "i_email": "Adresse de courrier électronique",
+    "i_email": "Endereço E-mail",
     "i_email_optional_": "Adresse de courrier électronique (optionnel) :",
     "i_anti_spam_system_": "Système anti-spam :",
     
@@ -38,17 +38,17 @@
     "i_yes_share_conditions": "Oui, sous condition de partage dans les mêmes conditions",
     "i_allow_commercial_use_question": "Autorisez-vous les utilisations commerciales de votre œuvre ?",
     "i_license_jurisdiction": "Juridiction de la licence",
-    "i_fr": "France",
+    "i_fr": "França",
     "i_uk": "Royaume Uni",
-    "i_us": "Etats-Unis",
-    "i_it": "Italie",
+    "i_us": "Estados Unidos",
+    "i_it": "Italia",
     "i_save": "Enregistrer",
     "i_cancel": "Annuler",
     "i_selected_license": "Licence sélectionnée",
     "i_not_free_license": "Ce n'est pas une licence culturelle gratuite",
     
-    "i_language": "Langue",
-    "i_language_": "Langue :",
+    "i_language": "Lingua",
+    "i_language_": "Lingua :",
     "i_trad": "Trad.",
     
     "i_translation": "Traduction",
