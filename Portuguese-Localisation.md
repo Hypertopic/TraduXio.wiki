@@ -1,8 +1,8 @@
 ```json
 
-    "i_analyze_compare": "Analysez et comparez",
-    "i_participative_translation": "Traduction participative de textes culturels",
-    "i_traduxio_description": "TraduXio est un environnement collaboratif pour les traducteurs de textes culturels.",
+    "i_analyze_compare": "Analisar e comparar",
+    "i_participative_translation": "Tradução colaborativa de textos cultuais",
+    "i_traduxio_description": "TraduXio é uma ferramenta collaborativa para os tradutores de textos culturais.",
     "i_analyze_compare_description": "TraduXio met à votre disposition la possibilité d'analyser et de comparer les traductions d'une même œuvre, mais également de conserver toutes vos contributions.",
     "i_choose_license": "Choisissez votre licence",
     "i_choose_license_description": "TraduXio vous permet de définir une licence pour garantir les droits de vos contributions. La définition des licences est basée sur le modèle du Creative Commons.",
