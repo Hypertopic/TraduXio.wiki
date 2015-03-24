@@ -33,7 +33,7 @@
     
     "i_license_characteristics": "Caractéristiques de la licence",
     "i_allow_changes_question": "Autorisez-vous les modifications de votre création ?",
-    "i_yes": "Oui",
+    "i_yes": "Sim",
     "i_no": "Non",
     "i_yes_share_conditions": "Oui, sous condition de partage dans les mêmes conditions",
     "i_allow_commercial_use_question": "Autorisez-vous les utilisations commerciales de votre œuvre ?",
@@ -53,16 +53,16 @@
     
     "i_translation": "Traduction",
     "i_translation_": "Traduction :",
-    "i_create": "Créer",
+    "i_create": "Criar",
     "i_delete_text_and_translations": "Supprimer le texte et toutes ses traductions",
     "i_hide": "Cacher",
-    "i_edit": "Éditer",
-    "i_edit_license": "Éditer la licence",
+    "i_edit": "Editar",
+    "i_edit_license": "Editar la licence",
     "i_all_rights_reserved": "Tous droits réservés",
     
     "i_search": "Rechercher",
     "i_confirm_delete": "La suppression est irréversible. Continuer ?",
-    "i_read": "Lire",
-    "i_year": "Année",
-    "i_author": "Auteur",
+    "i_read": "Leer",
+    "i_year": "Ano",
+    "i_author": "Autor",
     "i_title": "Titre"
