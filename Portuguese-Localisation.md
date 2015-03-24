@@ -14,7 +14,7 @@
     
     "i_works": "Obras",
     "i_my_translations": "Minhas traduções",
-    "i_concordance": "Concordance",
+    "i_concordance": "Concordância",
     
     "i_about": "À propos de",
     "i_copyright": "Respect des droits d'auteur",
@@ -25,17 +25,17 @@
     "i_wrong_ref": "Référence erronée ou manquante (auteur, éditeur, licence...)",
     "i_protected_work": "Diffusion d'une œuvre protégée non-assimilable à une citation courte",
     "i_details": "Detalhes",
-    "i_optional_details_": "Détails (optionnel) :",
+    "i_optional_details_": "Detalhes (optionnel) :",
     "i_optional": "optionnel",
     "i_email": "Endereço E-mail",
-    "i_email_optional_": "Adresse de courrier électronique (optionnel) :",
+    "i_email_optional_": "Endereço E-mail (optionnel) :",
     "i_anti_spam_system_": "Système anti-spam :",
     
     "i_license_characteristics": "Caractéristiques de la licence",
     "i_allow_changes_question": "Autorisez-vous les modifications de votre création ?",
     "i_yes": "Sim",
-    "i_no": "Non",
-    "i_yes_share_conditions": "Oui, sous condition de partage dans les mêmes conditions",
+    "i_no": "Não",
+    "i_yes_share_conditions": "Sim, sous condition de partage dans les mêmes conditions",
     "i_allow_commercial_use_question": "Autorisez-vous les utilisations commerciales de votre œuvre ?",
     "i_license_jurisdiction": "Juridiction de la licence",
     "i_fr": "França",
@@ -54,7 +54,7 @@
     "i_translation": "Traduction",
     "i_translation_": "Traduction :",
     "i_create": "Criar",
-    "i_delete_text_and_translations": "Supprimer le texte et toutes ses traductions",
+    "i_delete_text_and_translations": "Supprimir o texto e todas as traduções dele",
     "i_hide": "Cacher",
     "i_edit": "Editar",
     "i_edit_license": "Editar la licence",
@@ -65,4 +65,4 @@
     "i_read": "Leer",
     "i_year": "Ano",
     "i_author": "Autor",
-    "i_title": "Titre"
+    "i_title": "Título"
