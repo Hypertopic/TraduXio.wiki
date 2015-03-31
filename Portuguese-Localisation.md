@@ -6,10 +6,10 @@
     "i_analyze_compare_description": "TraduXio  oferece a possibilidade de analisar e comparar as traduções de uma mesma obra, mas também de conservar todas as suas contribuições.",
     "i_choose_license": "Escolha sua licença",
     "i_choose_license_description": "TraduXio oferece a possibilidade de definir uma licença para assegurar os direitos sobre as contribuições efetuadas. A definição das licenças baseia-se no modelo Creative Commons.",
-    "i_search_translations": "Pesquise traduções",
+    "i_search_translations": "Pesquise as traduções",
     "i_search_translations_description": "TraduXio oferece a possibilidade de pesquisar a tradução de um ou mais termos através de uma biblioteca de obras de modo simples e eficaz.",
     "i_work_together": "Trabalhe em conjunto com outros colaboradores",
-    "i_work_together_description": "TraduXio propose un environnement collaboratif. Il comprend un outil de traduction permettant à plusieurs collaborateurs de traduire une même œuvre en simultané.",
+    "i_work_together_description": "TraduXio oferece um ambiente colaborativo. Este compreende uma ferramenta de tradução que permite que vários usuários traduzam uma mesma obra simultaneamente.",
     "i_start": "Começar",
     
     "i_works": "Obras",
