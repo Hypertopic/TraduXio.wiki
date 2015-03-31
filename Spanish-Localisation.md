@@ -1,24 +1,23 @@
-```json
 
     "i_analyze_compare": "Analisar e comparar",
     "i_participative_translation": "Tradução colaborativa de textos culturais",
     "i_traduxio_description": "TraduXio é uma ferramenta colaborativa para os tradutores de textos culturais.",
-    "i_analyze_compare_description": "TraduXio met à votre disposition la possibilité d'analyser et de comparer les traductions d'une même œuvre, mais également de conserver toutes vos contributions.",
+    "i_analyze_compare_description": "TraduXio  oferece a possibilidade de analisar e comparar as traduções de uma mesma obra, mas também de conservar todas as suas contribuições.",
     "i_choose_license": "Escolha sua licença",
-    "i_choose_license_description": "TraduXio vous permet de définir uma licença pour garantir os direitos de vos contributions. A definição das licenças est basée sur le modèle du Creative Commons.",
-    "i_search_translations": "Pesquise traduções",
-    "i_search_translations_description": "TraduXio vous offre la possibilité de rechercher a tradução d'un ou plusieurs termes au travers d'une bibliothèque d'œuvres de manière simple et efficace.",
+    "i_choose_license_description": "TraduXio oferece a possibilidade de definir uma licença para assegurar os direitos sobre as contribuições efetuadas. A definição das licenças baseia-se no modelo Creative Commons.",
+    "i_search_translations": "Pesquise as traduções",
+    "i_search_translations_description": "TraduXio oferece a possibilidade de pesquisar a tradução de um ou mais termos através de uma biblioteca de obras de modo simples e eficaz.",
     "i_work_together": "Trabalhe em conjunto com outros colaboradores",
-    "i_work_together_description": "TraduXio propose un environnement collaboratif. Il comprend un outil de traduction permettant à plusieurs collaborateurs de traduire une même œuvre en simultané.",
+    "i_work_together_description": "TraduXio oferece um ambiente colaborativo. Este compreende uma ferramenta de tradução que permite que vários usuários traduzam uma mesma obra simultaneamente.",
     "i_start": "Começar",
-    
+
     "i_works": "Obras",
     "i_my_translations": "Minhas traduções",
     "i_concordance": "Concordância",
-    
+
     "i_about": "Sobre",
     "i_copyright": "Respeite os Direitos Autorais",
-    
+
     "i_report": "Denuncie",
     "i_report_description": "Denuncie uma publicação abusiva",
     "i_at_page_": "na página :",
@@ -27,12 +26,12 @@
     "i_details": "Detalhes",
     "i_optional_details_": "Detalhes (opcional) :",
     "i_optional": "opcional",
-    "i_email": "Endereço E-mail",
-    "i_email_optional_": "Endereço E-mail (opcional) :",
+    "i_email": "E-mail",
+    "i_email_optional_": "E-mail (opcional) :",
     "i_anti_spam_system_": "Sistema anti-spam :",
-    
-    "i_license_characteristics": "Caractérísticas da licença",
-    "i_allow_changes_question": "Autoriza as modificações feitas na sua criação?",
+
+    "i_license_characteristics": "Características da licença",
+    "i_allow_changes_question": "Autoriza que modificações sejam feitas na sua obra?",
     "i_yes": "Sim",
     "i_no": "Não",
     "i_yes_share_conditions": "Sim, sob condição de compartilhamento nos mesmos termos legais",
@@ -46,11 +45,11 @@
     "i_cancel": "Cancelar",
     "i_selected_license": "Licença selecionada",
     "i_not_free_license": "Não é uma licença cultural gratuita",
-    
-    "i_language": "Lingua",
-    "i_language_": "Lingua :",
+
+    "i_language": "Língua",
+    "i_language_": "Língua :",
     "i_trad": "Trad.",
-    
+
     "i_translation": "Tradução",
     "i_translation_": "Tradução :",
     "i_create": "Criar",
@@ -59,10 +58,11 @@
     "i_edit": "Editar",
     "i_edit_license": "Editar a licença",
     "i_all_rights_reserved": "Todos os direitos reservados",
-    
+
     "i_search": "Pesquisar",
     "i_confirm_delete": "A supressão é irreversível. Continuar?",
     "i_read": "Ler",
     "i_year": "Ano",
     "i_author": "Autor",
     "i_title": "Título"
+
