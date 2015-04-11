@@ -1,6 +1,6 @@
 ```json
 
-"i_analyze_compare": "Analisar e comparar",
+    "i_analyze_compare": "Analisar e comparar",
     "i_participative_translation": "Tradução colaborativa de textos culturais",
     "i_traduxio_description": "TraduXio é uma ferramenta colaborativa para os tradutores de textos culturais.",
     "i_analyze_compare_description": "TraduXio  oferece a possibilidade de analisar e comparar as traduções de uma mesma obra, mas também de conservar todas as suas contribuições.",
