@@ -60,9 +60,18 @@
     "i_edit_license": "Éditer la licence",
     "i_all_rights_reserved": "Tous droits réservés",
     
+    "i_add_work": "Ajouter une œuvre",
     "i_search": "Rechercher",
     "i_confirm_delete": "La suppression est irréversible. Continuer ?",
+    "i_delete_version": "Supprimer la traduction '%s' ?",
     "i_read": "Lire",
-    "i_year": "Année",
+    "i_year_original": "Date, année, ou siècle de l'œuvre",
+    "i_year_version": "Date, année, ou siècle de la traduction",
+    "i_original_language": "Langue de l'œuvre",
+    "i_original": "Œuvre originale",
+    "i_version_language": "Langue de traduction",
     "i_author": "Auteur",
-    "i_title": "Titre"
+    "i_version_author": "Auteur (translittéré si nécessaire)",
+    "i_translator": "Auteur de la traduction",
+    "i_title": "Titre",
+    "i_translated_title": "Tire traduit"
