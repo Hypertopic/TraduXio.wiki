@@ -1,4 +1,3 @@
-
     "i_analyze_compare": "Analizar y comparar",
     "i_participative_translation": "Traducción colaborativa de textos culturales",
     "i_traduxio_description": "TraduXio es una herramienta colaborativa para los traductores de textos culturales.",
@@ -58,11 +57,19 @@
     "i_edit": "Editar",
     "i_edit_license": "Editar la licencia",
     "i_all_rights_reserved": "Todos los derechos reservados",
-
+    
+    "i_add_work": "Añadir una obra",
     "i_search": "Buscar",
     "i_confirm_delete": "Esta acción es irreversible. ¿Continuar?",
+    "i_delete_version": "¿Borrar traducción '%s'?",
     "i_read": "Leer",
-    "i_year": "Año",
+    "i_year_original": "Fecha, año, o siglo de la obra",
+    "i_year_version": "Fecha, año, o siglo de la traducción",
+    "i_original_language": "Idioma de la obra",
+    "i_original": "Obra original",
+    "i_version_language": "Idioma de la traducción",
     "i_author": "Autor",
-    "i_title": "Título"
-
+    "i_version_author": "Autor (transliterado si es necesario)",
+    "i_translator": "Autor de la traducción",
+    "i_title": "Título",
+    "i_translated_title": "Título traducido"
