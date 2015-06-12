@@ -14,5 +14,10 @@ Notre idée est de créer un fil de discussion, afin de mieux structurer les dif
 ### Identification & notification
 Afin qu'un utilisateur puisse prendre part à la discussion, il sera impératif qu'il soit connecté avec son compte personnel. 
 La connexion permettra d'implémenter une autre fonctionnalité, qui est la possibilité de recevoir des notifications.
+
 En effet, un utilisateur pourra ainsi être notifié quand un forum qu'il surveille sera mis à jour.
 Deux types de notification peuvent être mis en place : 
+
+* Un envoi de mail à l'adresse de l'utilisateur
+* Un système de notification interne à la solution : 
+![](https://cloud.githubusercontent.com/assets/11505086/7684807/48998166-fd89-11e4-83ff-270df27b64c8.jpeg)
