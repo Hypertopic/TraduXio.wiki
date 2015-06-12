@@ -10,7 +10,7 @@ Dans la page de la modification de licence, renseignez-vous les informations:
 ** Voir la version
 ** Voir et éditer la version.
 
-Cliquez-vous le bouton "ajouter".
+Cliquer sur le bouton "ajouter".
 
 ## Partage une version publique (CC)
 ![](https://cloud.githubusercontent.com/assets/6094256/8004681/013141a4-0b82-11e5-857e-1377b28eb096.jpeg)
