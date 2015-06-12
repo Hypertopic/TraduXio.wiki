@@ -3,6 +3,8 @@
 Sur l'outil TraduXio, au sein de chaque oeuvre, chaque texte original et chaque traduction associée est couplée avec un outil de discussion, un forum.
 Dans chacun de ces forum, un sujet peut être ouvert par un utilisateur ( ex : proposition d'une meilleure traduction, question, discussion autour d'une oeuvre ...).
 
+Lien vers l'issue "Forum":[Forum](https://github.com/benel/TraduXio/issues/6)
+
 ## Structure du forum
 La discussion est actuellement un forum à plat : 
 ![frame|width=60px](https://cloud.githubusercontent.com/assets/2521188/7566860/947bc49e-f7f9-11e4-8c95-8683cdaef6a7.png )
