@@ -9,7 +9,7 @@ TraduXio - Traduction participative de textes culturels - est une plateforme par
 La plateforme permet à un utilisateur connecté de créer une oeuvre de part la création de sa version originale, si elle est disponible, ou directement par la création d'une traduction.
 
 
-## [[Gestion de compte]]
+## [Gestion de compte](https://github.com/benel/TraduXio/wiki/Inscription---Connexion)
 
 ## [[Oeuvres]]
 
