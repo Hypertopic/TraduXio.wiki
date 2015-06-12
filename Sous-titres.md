@@ -25,5 +25,7 @@ Pour faire un fichier exportable en fichier de sous-titre, il est nécessaire de
 ![Oeuvre avec sous-titres](https://cloud.githubusercontent.com/assets/9129775/7768779/ca134d4c-007e-11e5-9846-508e69a23ef1.png)
 
 # Créer un fichier de sous-titre à partir d'une oeuvre
-1. L'utilisateur ouvre l'oeuvre qu'il veut exporter (Notez bien que le format des rubriques doit respecter celui détailler dans l'introduction).
-2. 
+1. Ouvrir l'oeuvre que l'on veut exporter (Notez bien que le format des rubriques doit respecter celui détailler dans l'introduction).
+2. Appuyez sur le bouton exporter : 
+![Exporter une oeuvre](https://cloud.githubusercontent.com/assets/9129775/7768779/ca134d4c-007e-11e5-9846-508e69a23ef1.png)
+3. Le fichier de sous-titres est téléchargé par le navigateur.
