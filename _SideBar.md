@@ -1,4 +1,5 @@
 * [Index](https://github.com/benel/TraduXio/wiki/Fonctionnalit%C3%A9s-V2.1)
+* [[Introduction]]
 * [Gestion des comptes](https://github.com/benel/TraduXio/wiki/Inscription---Connexion)
 * [Oeuvres](https://github.com/benel/TraduXio/wiki/Oeuvres)
   * Création
