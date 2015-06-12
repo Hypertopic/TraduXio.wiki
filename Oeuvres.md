@@ -2,16 +2,16 @@
 * [Sommaire](#sommaire)
 * [Introduction](#introduction)
 * [Versions](#versions)
-* Actions principales
-* [Création](#création)
-* [Modification](#modification)
-* Consultation
+* [Actions principales](#actions principales)
+  * [Création](#création)
+  * [Modification](#modification)
+  * [Consultation](#consultation)
 * Actions secondaires
-* Système de partage
-* Système de rubrique
-* Discuter d'une oeuvre
+  * Système de partage
+  * Système de rubrique
+  * Discuter d'une oeuvre
 * Traductions spéciales
-* Sous-titres de vidéos
+  * Sous-titres de vidéos
 
 # Introduction
 Les oeuvres sont le coeur de TraduXio. Ce sont les différents textes : Traductions et oeuvres originales. Cette page sert de sommaire vers toutes les fonctionnalités liées aux oeuvres.
