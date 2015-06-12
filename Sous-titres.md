@@ -16,6 +16,14 @@ Exemple de fichier sous-titre dans TraduXio :
 Pour faire un fichier exportable en fichier de sous-titre, il est nécessaire de bien remplir les champs de rubriques.
 
 # Créer une oeuvre à partir d'un fichier de sous-titre
-
+1. Créer une oeuvre classique sur la page accueil de TraduXio.
+2. Arriver sur la page d'édition, remplir les différents champs : titre, auteur...
+3. Appuyer sur le bouton "Importer un fichier de sous-titre"
+![Importer un fichier de sous-titre](https://cloud.githubusercontent.com/assets/5971954/7768780/ca75c350-007e-11e5-8f19-b3c199bb681c.png)
+4. Dans la pop-up de choix de fichier, sélectionner le fichier de sous-titre modèle.
+5. La page génère la nouvelle oeuvre en fonction de ce fichier.
+![Oeuvre avec sous-titres](https://cloud.githubusercontent.com/assets/9129775/7768779/ca134d4c-007e-11e5-9846-508e69a23ef1.png)
 
 # Créer un fichier de sous-titre à partir d'une oeuvre
+1. L'utilisateur ouvre l'oeuvre qu'il veut exporter (Notez bien que le format des rubriques doit respecter celui détailler dans l'introduction).
+2. 
