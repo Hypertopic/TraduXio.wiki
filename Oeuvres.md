@@ -9,7 +9,7 @@
 * [Actions secondaires](#actions-secondaires)
   * [Système de partage](#système-de-partage)
   * [Système de rubrique](#système-de-rubrique)
-  * [Discuter d'une oeuvre](#discuter-d'une-oeuvre)
+  * [Discuter d'une oeuvre (forum)](#discuter-dune-oeuvre-forum)
 * [Traductions spéciales](#traductions-spéciales)
   * [Sous-titres de vidéos](#sous-titres-de-vidéos)
 
