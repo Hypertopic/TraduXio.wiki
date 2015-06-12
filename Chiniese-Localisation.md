@@ -30,7 +30,7 @@
 "i_anti_spam_system_": "反垃圾系统:",
 
 "i_license_characteristics": "许可特性",
-"i_allow_changes_question": "您允许作品被更改么",
+"i_allow_changes_question": "您允许作品被更改么？",
 "i_yes": "是",
 "i_no": "否",
 "i_yes_share_conditions": "是, 在相同条件下进行分享",
