@@ -27,7 +27,7 @@ Deux types de notification peuvent être mis en place :
 
 ## Utilisation du forum
 
-Protocole d'utilisation standard pour la création d'un fil de discussion:
+**Protocole d'utilisation standard pour la création d'un fil de discussion:**
 
 1. L'utilisateur se connecte
 
@@ -40,7 +40,9 @@ Protocole d'utilisation standard pour la création d'un fil de discussion:
 5. L'utilisateur clique sur le bouton "Ouvrir le sujet" pour commencer le fil de discussion
 
 
-Protocole d'utilisation standard pour la réponse à un message:
+
+
+**Protocole d'utilisation standard pour la réponse à un message:**
 
 1. L'utilisateur se connecte
 
