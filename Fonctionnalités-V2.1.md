@@ -6,7 +6,7 @@ Ce manuel d'utilisation a pour but d'expliquer le fonctionnement du logiciel _Tr
 
 ## [[Gestion de compte]]
 
-## [[Œuvres]]
+## [[Oeuvres]]
 
 ## [[Internationalisation]]
 
