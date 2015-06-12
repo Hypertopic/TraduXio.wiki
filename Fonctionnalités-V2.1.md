@@ -12,6 +12,8 @@ L'idée initiatique de cette plateforme est venue de Philippe Lacour qui s'est v
 * _care_ en anglais peut en français avoir deux sens : le soin ou la dimension morale de sollicitude (prendre soin de quelqu'un)
 * mouton en anglais dispose de deux traductions _mutton_, correspondant à l'animal que l'on mange et _sheep_ l'animal vivant. Cette subtilité n'existe pas en français, il est donc nécessaire d'avoir un contexte pour bien traduire ces notions.
 
+La plateforme TraduXio a donc pour but la traduction participative afin de pouvoir regrouper l'ensemble des traductions d'une oeuvre.
+
 ## [Gestion de compte](https://github.com/benel/TraduXio/wiki/Inscription---Connexion)
 
 Afin de pouvoir utiliser la plateforme TraduXio il est nécessaire de créer un compte et de s'y connecter.
