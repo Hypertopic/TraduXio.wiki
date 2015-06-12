@@ -18,7 +18,7 @@ Cliquer sur le bouton "ajouter".
 
 ## Partage une version publique (CC)
 ![](https://cloud.githubusercontent.com/assets/6094256/8004681/013141a4-0b82-11e5-857e-1377b28eb096.jpeg)
-Dans la page de la modification de licence, renseignez-vous les informations:
+Dans la page de la modification de licence, renseigner les informations:
 * Nom d'utilisateur pour lui permet d'éditer votre version.
 
-Cliquez-vous le bouton "ajouter".
+Cliquer le bouton "ajouter".
