@@ -11,6 +11,8 @@ La plateforme permet à un utilisateur connecté de créer une oeuvre de part la
 
 ## [Gestion de compte](https://github.com/benel/TraduXio/wiki/Inscription---Connexion)
 
+Afin de pouvoir utiliser la plateforme TraduXio il est nécessaire de créer un compte et de s'y connecter.
+
 ## [[Oeuvres]]
 
 ## [[Internationalisation]]
