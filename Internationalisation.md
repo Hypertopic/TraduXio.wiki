@@ -7,7 +7,7 @@ Les interfaces de TraduXio sont disponibles en plusieurs langues :
 D'autres localisations sont à venir : 
 * [Arabe](https://github.com/benel/TraduXio/wiki/Arabic-localisation)
 * [Coréen](https://github.com/benel/TraduXio/wiki/Korean-Localization)
-* [Chinois](https://github.com/benel/TraduXio/wiki/Chinese-Simplified-Localization)
+* [Chinois](https://github.com/benel/TraduXio/wiki/Chinese-Simplified-Localisation)
 
 La langue de l'interface est choisie selon les préférences du navigateur.
 
