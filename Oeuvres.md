@@ -37,3 +37,4 @@ Les oeuvres sont le coeur de TraduXio. Ce sont les différents textes : Traducti
 # Traductions spéciales
 
 ## Sous-titres de vidéos 
+Il est possible sur TraduXio d'importer ou d'exporter des fichiers de sous-titres de vidéo. [Cette page](https://github.com/benel/TraduXio/wiki/Sous-titres) explique plus en détails le fonctionnement de ces systèmes.
