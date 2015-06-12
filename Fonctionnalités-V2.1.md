@@ -4,6 +4,8 @@ Ce manuel d'utilisation a pour but d'expliquer le fonctionnement du logiciel Tra
 
 ## Introduction
 
+### Le projet 
+
 TraduXio - Traduction participative de textes culturels - est une plateforme participative ayant pour objectif la traduction d’œuvres.
 
 La plateforme permet à un utilisateur connecté de créer une oeuvre de part la création de sa version originale, si elle est disponible, ou directement par la création d'une traduction.
@@ -13,6 +15,10 @@ L'idée initiatique de cette plateforme est venue de Philippe Lacour qui s'est v
 * mouton en anglais dispose de deux traductions _mutton_, correspondant à l'animal que l'on mange et _sheep_ l'animal vivant. Cette subtilité n'existe pas en français, il est donc nécessaire d'avoir un contexte pour bien traduire ces notions.
 
 La plateforme TraduXio a donc pour but la traduction participative afin de pouvoir regrouper l'ensemble des traductions d'une oeuvre.
+
+### La méthode de travail
+
+
 
 ## [Gestion de compte](https://github.com/benel/TraduXio/wiki/Inscription---Connexion)
 
