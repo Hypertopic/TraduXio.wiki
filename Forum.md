@@ -53,3 +53,5 @@ Deux types de notification peuvent être mis en place :
 4. L'utilisateur Clique sur le bouton répondre 
 
 4. L'utilisateur remplit le cadre de texte prévu à cet effet et valide
+
+
