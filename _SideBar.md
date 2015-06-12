@@ -11,4 +11,4 @@
   * [Rubriques](https://github.com/benel/TraduXio/wiki/Rubriques)
   * [Sous-titres](https://github.com/benel/TraduXio/wiki/Sous-titres)
 * [Internationalisation](https://github.com/benel/TraduXio/wiki/Internationalisation)
-* Concordance
+* [Concordance](https://github.com/benel/TraduXio/wiki/Concordance)
