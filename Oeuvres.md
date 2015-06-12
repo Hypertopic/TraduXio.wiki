@@ -29,7 +29,7 @@ Les oeuvres sont le coeur de TraduXio. Ce sont les différents textes : Traducti
 # Actions secondaires
 
 ## Système de partage
-[Cette page](https://github.com/benel/TraduXio/wiki/Partage-une-version) explique le système de partage.
+[Cette page](https://github.com/benel/TraduXio/wiki/Partager-une-version) explique le système de partage.
 
 ## Système de rubrique
 [Cette page](https://github.com/benel/TraduXio/wiki/Rubriques) explique en détails le système de rubrique.
