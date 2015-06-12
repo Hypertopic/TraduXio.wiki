@@ -1,10 +1,10 @@
 # Sommaire
-* [Sommaire](#Sommaire)
-* Introduction
-* Versions
+* [Sommaire](#sommaire)
+* [Introduction](#introduction)
+* [Versions](#versions)
 * Actions principales
-* Création
-* Modification
+* [Création](#création)
+* [Modification](#modification)
 * Consultation
 * Actions secondaires
 * Système de partage
