@@ -1,5 +1,5 @@
 # Sommaire
-* Sommaire
+* [Sommaire](#Sommaire)
 * Introduction
 * Versions
 * Actions principales
