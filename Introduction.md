@@ -11,3 +11,25 @@ L'idée initiatique de cette plateforme est venue de Philippe Lacour qui s'est v
 La plateforme TraduXio a donc pour but la traduction participative afin de pouvoir regrouper l'ensemble des traductions d'une oeuvre.
 
 ### La méthode de travail
+
+La méthode de travail utilisée pour la réalisation de cette version a été inspirée des méthodes agiles.
+Ainsi afin d'avancer sur cette version il a fallu : 
+* Réaliser des entretiens avec notre client
+* Définir des fonctionnalités
+* Réaliser des scénarios
+* Réaliser des maquettes
+* Réaliser des tests de recette
+
+Le développement étant à la charge de l'équipe de développement, nous ne sommes pas intervenus sur cette partie.
+
+Cette méthode repose sur une notion essentielle : la **priorité**. Ainsi, chaque fonctionnalité a une priorité que l'on a discutée et définie avec le client. Cette priorité va nous permettre de faire avancer les fonctionnalités considérées comme importantes par le client avant celles moins importantes. Cette notion est très importante car les efforts sont concentrés sur les fonctionnalités mises en top priorité.
+
+#### Les entretiens
+
+#### La définition des fonctionnalités
+
+#### La réalisation des scénarios
+
+#### La réalisation des maquettes
+
+#### La réalisation des tests de recette
