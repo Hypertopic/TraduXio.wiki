@@ -23,3 +23,21 @@ Deux types de notification peuvent être mis en place :
 * Un envoi de mail à l'adresse de l'utilisateur
 * Un système de notification interne à la solution : 
 ![](https://cloud.githubusercontent.com/assets/11505086/7684807/48998166-fd89-11e4-83ff-270df27b64c8.jpeg)
+
+
+## Utilisation du forum
+
+Protocole d'utilisation standard pour la création d'un fil de discussion:
+1. L'utilisateur se connecte
+2. L'utilisateur accède à une oeuvre et sa traduction
+3. L'utilisateur Clique sur le bouton "discuter" de la traduction ou de l'oeuvre originale voulue.
+4. L'utilisateur remplit le cadre de texte prévu à cet effet.
+5. L'utilisateur clique sur le bouton "Ouvrir le sujet" pour commencer le fil de discussion
+
+
+Protocole d'utilisation standard pour la réponse à un message.
+1. L'utilisateur se connecte
+2. L'utilisateur accède à une oeuvre et sa traduction
+3. L'utilisateur Clique sur le bouton "discuter" de la traduction ou de l'oeuvre originale voulue.
+4. L'utilisateur Clique sur le bouton répondre 
+4. L'utilisateur remplit le cadre de texte prévu à cet effet et valide
