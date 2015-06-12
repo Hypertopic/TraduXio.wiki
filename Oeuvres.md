@@ -34,6 +34,7 @@ Les oeuvres sont le coeur de TraduXio. Ce sont les différents textes : Traducti
 ## Système de rubrique
 
 ## Discuter d'une oeuvre (forum)
+[Cette page](https://github.com/benel/TraduXio/wiki/Forum) explique en détail le système de forum.
 
 # Traductions spéciales
 
