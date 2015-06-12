@@ -21,3 +21,5 @@ Deux types de notification peuvent être mis en place :
 * Un envoi de mail à l'adresse de l'utilisateur
 * Un système de notification interne à la solution : 
 ![](https://cloud.githubusercontent.com/assets/11505086/7684807/48998166-fd89-11e4-83ff-270df27b64c8.jpeg)
+
+## Utilisation du forum : 
