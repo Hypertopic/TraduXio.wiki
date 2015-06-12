@@ -5,7 +5,7 @@ Dans chacun de ces forum, un sujet peut être ouvert par un utilisateur ( ex : p
 
 
 La discussion est actuellement un forum à plat : 
-![](https://cloud.githubusercontent.com/assets/2521188/7566860/947bc49e-f7f9-11e4-8c95-8683cdaef6a7.png |width=640px)
+![frame|width=640px](https://cloud.githubusercontent.com/assets/2521188/7566860/947bc49e-f7f9-11e4-8c95-8683cdaef6a7.png )
 
 
 Notre idée est de créer un fil de discussion, afin de mieux structurer les différents échanges, et de permettre d'augmenter leur nombre.
