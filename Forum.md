@@ -3,7 +3,7 @@
 Sur l'outil TraduXio, au sein de chaque oeuvre, chaque texte original et chaque traduction associée est couplée avec un outil de discussion, un forum.
 Dans chacun de ces forum, un sujet peut être ouvert par un utilisateur ( ex : proposition d'une meilleure traduction, question, discussion autour d'une oeuvre ...).
 
-Lien vers l'issue "Forum":[Forum](https://github.com/benel/TraduXio/issues/6)
+Lien vers l'issue "Forum" : [Forum](https://github.com/benel/TraduXio/issues/86)
 
 ## Structure du forum
 La discussion est actuellement un forum à plat : 
@@ -23,5 +23,3 @@ Deux types de notification peuvent être mis en place :
 * Un envoi de mail à l'adresse de l'utilisateur
 * Un système de notification interne à la solution : 
 ![](https://cloud.githubusercontent.com/assets/11505086/7684807/48998166-fd89-11e4-83ff-270df27b64c8.jpeg)
-
-## Utilisation du forum : 
