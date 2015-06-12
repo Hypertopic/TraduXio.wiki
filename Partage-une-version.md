@@ -1,6 +1,6 @@
 # Utilisation
 
-Cliquez-vous le bouton de cadenas (version privée) ou le bouton de CC (version publique).
+Cliquez sur le bouton de cadenas (version privée) ou le bouton de CC (version publique).
 
 ## Partage une version privée
 ![](https://cloud.githubusercontent.com/assets/6094256/8004519/a4974854-0b80-11e5-9f0a-86a7f529d7b4.jpeg)
