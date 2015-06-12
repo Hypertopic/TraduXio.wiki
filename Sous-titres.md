@@ -1,7 +1,7 @@
 # Sommaire
 * [Introduction](#introduction)
-* [Créer une oeuvre à partir d'un fichier de sous-titre](#créer-une-oeuvre-à-partir-d'un-fichier-de-sous-titre)
-* [Créer un fichier de sous-titre à partir d'une oeuvre](#créer-un-fichier-de-sous-titre-à-partir-d'une-oeuvre)
+* [Créer une oeuvre à partir d'un fichier de sous-titre](#créer-une-oeuvre-à-partir-dun-fichier-de-sous-titre)
+* [Créer un fichier de sous-titre à partir d'une oeuvre](#créer-un-fichier-de-sous-titre-à-partir-dune-oeuvre)
 
 # Introduction
 Il est dorénavant possible d'importer et d'exporter des fichiers de sous-titres pour créer ou récupérer des oeuvres.
