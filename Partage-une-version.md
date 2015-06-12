@@ -1,3 +1,7 @@
+Dans cette partie, nous vous expliqurons le système de partage:
+* Droit de lecture et d'écriture d'une verion privée. 
+* Droit d'écriture d'une version publique.
+
 # Utilisation
 
 Cliquer sur le bouton de cadenas (version privée) ou le bouton de CC (version publique).
