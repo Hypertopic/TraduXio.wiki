@@ -2,7 +2,6 @@
 
 Il était possible jusqu'à aujourd'hui de modifier les différents blocs d'une version originale, donc d'ajouter et de supprimer du texte, par contre, il était impossible d’amender une version originale et donc d'ajouter des blocs. 
 
-La fonctionnalité serait donc la modification de la version originale d'une oeuvre.
 Il faut cependant préciser le terme "modification". Ici il s'agit d'une modification de structure donc de l'ajout d'un bloc au sein d'une version originale ou encore de la scission d'un bloc
 
 # Ajouter un bloc 
