@@ -38,7 +38,7 @@ Ces réunions, surtout les premières, on donc amené le client à nous annoncer
 
 #### La réalisation des scénarios
 
-Une fois les fonctionnalités définies et priorisées, il faut réaliser des scénarios. Un scénario est une petite histoire écrite mettant en scène des utilisateurs de TraduXio effectuant les actions nécessaires à l'utilisation de notre fonctionnalité.
+Une fois les fonctionnalités définies et priorisées, il faut réaliser des scénarios. Un scénario est une petite histoire écrite mettant en scène des utilisateurs de TraduXio effectuant les actions nécessaires à l'utilisation de notre fonctionnalité, il s'agit là de réelle mise en situation.
 
 #### La réalisation des maquettes
 
@@ -46,6 +46,6 @@ Une fois le scénario réalisé, il va servir de support à la réalisation des 
 
 #### La réalisation des tests de recette
 
-Enfin, avant la phase de développement, il est nécessaire de réaliser les divers tests de recette de la fonctionnalité. A l'aide de l'outil Capybara nous avons pu émuler l’interaction d'un utilisateur sur le site qui effectuerait les actions nécessaires au bon déroulement de la fonctionnalité. 
+Enfin, avant la phase de développement, il est nécessaire de réaliser les divers tests de recette de la fonctionnalité. A l'aide de l'outil Capybara nous avons pu émuler l’interaction d'un utilisateur sur le site qui effectuerait les actions nécessaires au bon déroulement de la fonctionnalité. La réalisation de ces tests est facilité par l'écriture du scénario, l'idée étant de suivre le plus fidèlement possible ce que le scénario mentionne.
 
 Ces différentes étapes ne sont pas linéaire, il nous ait par exemple arrivé de repasser une fonctionnalité qui était en maquette à l'étape scénario car à la réalisation des maquettes on a pu remarquer un problème / une incohérence etc. D'ailleurs, le passage d'une étape à une autre est soumise à une validation par une autre équipe que celle ayant réalisé l'étape.
