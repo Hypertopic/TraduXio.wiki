@@ -1,8 +1,6 @@
 # Définition de la fonctionnalité
 
-Il était possible jusqu'à aujourd'hui de modifier les différents blocs d'une version originale, donc d'ajouter et de supprimer du texte, par contre, il était impossible d’amender une version originale et donc d'ajouter des blocs. 
-
-Il faut cependant préciser le terme "modification". Ici il s'agit d'une modification de structure donc de l'ajout d'un bloc au sein d'une version originale ou encore de la scission d'un bloc
+Il était possible jusqu'à aujourd'hui de modifier le contenu des différents blocs d'une version originale. Cependant, il était impossible d’amender une version originale, c'est à dire d'ajouter / déplacer des blocs. Cette fonctionnalité de "modification" permet de mettre à jour la structure d'une version original, via l'ajout, le déplacement ou encore la scission de blocs.
 
 # Ajouter un bloc 
 
