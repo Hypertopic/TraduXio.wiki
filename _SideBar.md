@@ -2,7 +2,7 @@
 * [[Introduction]]
 * [Gestion des comptes](https://github.com/benel/TraduXio/wiki/Inscription---Connexion)
 * [Oeuvres](https://github.com/benel/TraduXio/wiki/Oeuvres)
-  * Création
+  * [Création](https://github.com/benel/TraduXio/wiki/Cr%C3%A9ation)
   * [[Modification]]
   * [Consultation](https://github.com/benel/TraduXio/wiki/Consultation)
   * [Partager une version](https://github.com/benel/TraduXio/wiki/Partager-une-version)
