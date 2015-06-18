@@ -25,6 +25,7 @@ Les oeuvres sont le coeur de TraduXio. Ce sont les différents textes : Traducti
 ## Modification
 
 ## Consultation
+[Cette page](https://github.com/benel/TraduXio/wiki/Consultation) explique le système de consultation.
 
 # Actions secondaires
 
