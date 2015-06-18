@@ -4,7 +4,7 @@ TraduXio - Traduction participative de textes culturels - est une plateforme par
 
 La plateforme permet à un utilisateur connecté de créer une oeuvre de part la création de sa version originale, si elle est disponible, ou directement par la création d'une traduction.
 
-L'idée initiatique de cette plateforme est venue de Philippe Lacour qui s'est vu confronté à des problèmes de traductions d'une langue à une autre. Effectivement, il est compliqué de traduire des mots pour lesquels dans une langue nous n'aurions pas directement de mot similaire, par exemple : 
+L'idée initiale de cette plateforme est venue de Philippe Lacour qui s'est vu confronté à des problèmes de traductions d'une langue à une autre. Effectivement, il est compliqué de traduire des mots pour lesquels dans une langue nous n'aurions pas directement de mot similaire, par exemple : 
 * _care_ en anglais peut en français avoir deux sens : le soin ou la dimension morale de sollicitude (prendre soin de quelqu'un)
 * mouton en anglais dispose de deux traductions _mutton_, correspondant à l'animal que l'on mange et _sheep_ l'animal vivant. Cette subtilité n'existe pas en français, il est donc nécessaire d'avoir un contexte pour bien traduire ces notions.
 
@@ -28,17 +28,17 @@ Cette méthode repose sur une notion essentielle : la **priorité**. Ainsi, chaq
 
 #### Les entretiens
 
-Régulièrement, environ toutes les deux semaines, nous avions un rendez-vous par webcam interposées avec notre client, Guillaume Jeanmaire, professeur de traduction à l'université de Corée. Ces réunions avaient plusieurs buts, dans un premier temps : savoir comment notre client utilise l'outil et quelles fonctionnalités il souhaiterai voir intégrer à la TraduXio.
+Régulièrement, environ toutes les deux semaines, nous avions un rendez-vous par webcam interposées avec notre client, Guillaume Jeanmaire, professeur de traduction à l'université de Corée. Ces réunions avaient plusieurs buts, dans un premier temps : savoir comment notre client utilise l'outil et quelles fonctionnalités il souhaiterait voir intégrées à TraduXio.
 Cette deuxième partie va être une constante dans nos réunions, savoir si le client a de nouvelles attentes et voudrait de nouvelles fonctionnalités.
 Ces réunions permettent également au fur et à mesure de l'avancement de montrer nos divers résultats, que ce soit des scénarios pour valider que tout a été bien compris ou des maquettes.
 
 #### La définition des fonctionnalités
 
-Ces réunions, surtout les premières, on donc amené le client à nous annoncer diverses fonctionnalités qui pour lui semble manquante. Il nous a fallu définir concrètement ces fonctionnalités, en saisir le but, et leur priorité afin de les placer dans notre liste de fonctionnalités à réaliser à la bonne position.
+Ces réunions, surtout les premières, ont donc amené le client à nous annoncer diverses fonctionnalités qui pour lui semblent manquantes. Il nous a fallu définir concrètement ces fonctionnalités, en saisir le but, et leur priorité afin de les placer dans notre liste de fonctionnalités à réaliser à la bonne position.
 
 #### La réalisation des scénarios
 
-Une fois les fonctionnalités définies et priorisées, il faut réaliser des scénarios. Un scénario est une petite histoire écrite mettant en scène des utilisateurs de TraduXio effectuant les actions nécessaires à l'utilisation de notre fonctionnalité, il s'agit là de réelle mise en situation.
+Une fois les fonctionnalités définies et priorisées, il faut réaliser des scénarios. Un scénario est une petite histoire écrite mettant en scène des utilisateurs de TraduXio effectuant les actions nécessaires à l'utilisation de notre fonctionnalité, il s'agit là de réelles mises en situation.
 
 #### La réalisation des maquettes
 
@@ -46,6 +46,6 @@ Une fois le scénario réalisé, il va servir de support à la réalisation des 
 
 #### La réalisation des tests de recette
 
-Enfin, avant la phase de développement, il est nécessaire de réaliser les divers tests de recette de la fonctionnalité. A l'aide de l'outil Capybara nous avons pu émuler l’interaction d'un utilisateur sur le site qui effectuerait les actions nécessaires au bon déroulement de la fonctionnalité. La réalisation de ces tests est facilité par l'écriture du scénario, l'idée étant de suivre le plus fidèlement possible ce que le scénario mentionne.
+Enfin, avant la phase de développement, il est nécessaire de réaliser les divers tests de recette de la fonctionnalité. A l'aide de l'outil Capybara nous avons pu émuler l’interaction d'un utilisateur sur le site qui effectuerait les actions nécessaires au bon déroulement de la fonctionnalité. La réalisation de ces tests est facilitée par l'écriture du scénario, l'idée étant de suivre le plus fidèlement possible ce que le scénario mentionne.
 
-Ces différentes étapes ne sont pas linéaire, il nous ait par exemple arrivé de repasser une fonctionnalité qui était en maquette à l'étape scénario car à la réalisation des maquettes on a pu remarquer un problème / une incohérence etc. D'ailleurs, le passage d'une étape à une autre est soumise à une validation par une autre équipe que celle ayant réalisé l'étape.
+Ces différentes étapes ne sont pas linéaire, il nous ait par exemple arrivé de repasser une fonctionnalité qui était en maquette à l'étape scénario car à la réalisation des maquettes on a pu remarquer un problème / une incohérence. D'ailleurs, le passage d'une étape à une autre est soumise à une validation par une autre équipe que celle ayant réalisée l'étape.
