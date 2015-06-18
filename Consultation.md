@@ -13,11 +13,11 @@ il affiche aussi d'autres informations telles la langue, l'auteur, la date de cr
 
 ![](https://cloud.githubusercontent.com/assets/11505086/7917130/4d358788-0888-11e5-9ae7-b3186f5992d2.jpeg)
 
-## Aperçu
+## Aperçu des versions
 
 Une fois dans une œuvre vous ne pouvez déplier que les traduction ou textes originaux où vous avez des droits de lecture.
 
-Un exemple d’œuvre où vous n'avez les droit de lecture que pour ses traductions :
+Un exemple d’œuvre où vous n'avez les droits de lecture que pour ses traductions :
 ![](https://cloud.githubusercontent.com/assets/2521188/8037416/e54c82a4-0dfd-11e5-9d2c-bebef8a15db0.png)
 
 Ou un exemple d’œuvre où vous n'avez aucun droit de lecture :
