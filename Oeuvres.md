@@ -21,6 +21,7 @@ Les oeuvres sont le coeur de TraduXio. Ce sont les différents textes : Traducti
 # Actions principales
 
 ## Création
+[Cette page](https://github.com/benel/TraduXio/wiki/Cr%C3%A9ation) indique comment créer une oeuvre.
 
 ##  [[Modification]]
 
