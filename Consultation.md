@@ -2,9 +2,14 @@
 
 ## Liste générale
 
+L'onglet "œuvres" permet de consulter l'ensemble des œuvres classifiées par langues.
+
 ![](https://cloud.githubusercontent.com/assets/11721453/8240321/2672ac7a-1602-11e5-85f0-dcfbc2af6ea1.png)
 
 ## Mes traduction
+
+L'onglet "Mes Traductions" affiche un tableau des œuvres dont lesquelles vous avez effectué une traduction.
+il affiche aussi d'autres informations telles la langue, l'auteur, la date de création, le nom de votre traduction ainsi que son état de partage. Un raccourcis pour le forum est également présent.
 
 ![](https://cloud.githubusercontent.com/assets/11505086/7917130/4d358788-0888-11e5-9ae7-b3186f5992d2.jpeg)
 
