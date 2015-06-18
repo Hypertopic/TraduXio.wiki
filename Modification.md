@@ -24,15 +24,15 @@ Ce bloc peut par la suite être déplacé à l'aide d'un glisser déposer, et do
 Il est également possible de scinder un bloc en édition en plusieurs blocs. Effectivement, la technique vue précédemment peut être fastidieuse lors de l'ajout de plusieurs blocs à la suite. 
 L'idée est de conserver le même fonctionnement que pour l'ajout d'une oeuvre originale classique : le double retour chariot permet de créer un bloc lors de la première sauvegarde.
 
-Ainsi, l'utilisateur en mode édition se positionne sur le bloc souhaité
+Ainsi, entrez dans le mode édition et positionnez vous sur le bloc souhaité
 
 ![](https://cloud.githubusercontent.com/assets/11457688/7086385/a09dd410-df80-11e4-9c86-a05122aea990.jpeg)
 
-Il réalise deux retours chariots - aller à la ligne
+Réalisez deux retours chariots - aller à la ligne
 
 ![](https://cloud.githubusercontent.com/assets/11457688/7086389/b5fd9cf0-df80-11e4-9d98-1dce6adae959.jpeg)
 
-Une fois la sauvegarde effectuée en cliquant sur "Lire" l'utilisateur voir son texte scindé à l'endroit où les deux retours à la ligne ont été effectués
+Une fois la sauvegarde effectuée en cliquant sur "Lire" votre bloc est scindé à l'endroit où les deux retours à la ligne ont été effectués
 
 ![](https://cloud.githubusercontent.com/assets/11457688/7086390/d045af1c-df80-11e4-9f76-f4fd7b04dc3a.jpeg)
 
