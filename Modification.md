@@ -1,6 +1,6 @@
 # Définition de la fonctionnalité
 
-Il était possible jusqu'à aujourd'hui de modifier le contenu des différents blocs d'une version originale. Cependant, il était impossible d’amender une version originale, c'est à dire d'ajouter / déplacer des blocs. Cette fonctionnalité de "modification" permet de mettre à jour la structure d'une version original, via l'ajout, le déplacement ou encore la scission de blocs.
+Il était possible jusqu'à aujourd'hui de modifier le contenu des différents blocs d'une version originale. Cependant, il était impossible d’amender une version originale, c'est à dire d'ajouter / déplacer des blocs. Cette fonctionnalité de "modification" permet de mettre à jour la structure d'une version originale, via l'ajout, le déplacement ou encore la scission de blocs.
 
 # Ajouter un bloc 
 
