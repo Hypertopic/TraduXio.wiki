@@ -12,7 +12,7 @@ Une fois sur l'édition de la version originale, il suffit d'appuyer sur le bout
 
 ![](https://cloud.githubusercontent.com/assets/11505086/7027558/5c52439a-dd50-11e4-9141-c70c0d16bf74.jpeg)
 
-Ce bloc peut par la suite être déplacé à l'aide d'un glissé/déposé, et donc l'ajout d'un bloc où on le souhaite devient possible.
+Ce bloc peut par la suite être déplacé à l'aide d'un glisser-déposer, et donc l'ajout d'un bloc où on le souhaite devient possible.
 
 ![](https://cloud.githubusercontent.com/assets/11505086/7027578/6d0ab1f4-dd50-11e4-99a0-fa21fe106100.jpeg)
 
