@@ -25,11 +25,12 @@ Le développement étant à la charge de l'équipe de développement, nous ne so
 Cette méthode repose sur une notion essentielle : la **priorité**. Ainsi, chaque fonctionnalité a une priorité que l'on a discutée et définie avec le client. Cette priorité va nous permettre de faire avancer les fonctionnalités considérées comme importantes par le client avant celles moins importantes. Cette notion est très importante car les efforts sont concentrés sur les fonctionnalités mises en top priorité.
 
 #### Les entretiens
-
+En cours de rédaction
 #### La définition des fonctionnalités
-
+En cours de rédaction
 #### La réalisation des scénarios
-
+En cours de rédaction
 #### La réalisation des maquettes
-
+En cours de rédaction
 #### La réalisation des tests de recette
+En cours de rédaction
