@@ -4,7 +4,7 @@
 * [Oeuvres](https://github.com/benel/TraduXio/wiki/Oeuvres)
   * Création
   * Modification
-  * Consultation
+  * [Consultation](https://github.com/benel/TraduXio/wiki/Consultation)
   * [Partager une version](https://github.com/benel/TraduXio/wiki/Partager-une-version)
   * Versions
   * [Forum](https://github.com/benel/TraduXio/wiki/Forum)
