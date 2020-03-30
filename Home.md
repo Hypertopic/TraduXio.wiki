@@ -8,21 +8,31 @@ Features
 --------
 
 [[texts.png|frame|width=640px]]
+
 A "texts-base" rather than a "data-base".
 
+---
 [[translations.png|frame|width=640px]][[translations_gr.png|frame|width=640px]]
+
 Translate parts of an original text with your team (or on your own).
 
+---
 [[concordance.png|frame|width=640px]][[concordance_gr.png|frame|width=640px]]
+
 Check the on-site concordance for context-dependent phrases.
 
+---
 [[translations_gr2.png|frame|width=640px]]
+
 Compare different translations of the same text.
 
+---
 [[copyrights.png|frame|width=640px]]
+
 Protect copyrights.
 
-Note: Those figures are design mockups. Core features are already [in production](http://traduxio.hypertopic.org/). Check the [roadmap](issues) for more details of what is to be done.
+---
+Note: Those figures are design mockups. Core features are already [in production](http://traduxio.hypertopic.org/). Check the [roadmap](https://github.com/benel/TraduXio/milestones) for more details of what is to be done.
 
 Freedom
 -------
@@ -44,7 +54,7 @@ Credits
 
 **Design**: Aurélien Bénel, Diana Zambon.
 
-**Development**: Diana Zambon, Franck Eyraud.
+**Development**: Diana Zambon, Franck Eyraud, Aurélien Bénel, Alexis Deprez.
 
 **Fund raising & community building**: Any Freitas.
 
@@ -52,12 +62,13 @@ Credits
 
 **Partners**: [Unesco](http://portal.unesco.org/), [World association of young scientists](http://ways.org/), [Union latina] (http://www.unilat.org/), [Délégation générale à la langue française et aux langues de France](http://www.dglf.culture.gouv.fr/), [Organisation internationale de la francophonie](http://www.francophonie.org/), [Centre Marc Bloch](http://www.cmb.hu-berlin.de/cmb/).
 
+Contact
+-------
+
+traduxio@hypertopic.org
+
 References
 ----------
 
-Philippe Lacour, Aurélien Bénel, Franck Eyraud, Any Freitas, Diana Zambon.
-TIC, collaboration et traduction : Vers de nouveaux laboratoires numériques de translocalisation culturelle
-[Meta: Translators’ journal. vol. 55 no. 4](http://www.erudit.org/revue/meta/2010/v55/n4/). Presses universitaires de Montréal. 2010
-
-Aurélien Bénel, Philippe Lacour. Towards a participative platform for cultural texts translators. El Morr, Christo; Maret, Pierre (Eds.). [Virtual Community Building and the Information Society: Current and Future Directions](http://www.igi-global.com/bookstore/titledetails.aspx?titleid=50526). IGI Global, to be published.
-
+* [about the software](http://publications.icd.utt.fr/316a93a7d5280e99f1c696309a00bf49),
+* [about the challenges of the project](http://publications.icd.utt.fr/71376a63935238483d1e86d5690005fd).
